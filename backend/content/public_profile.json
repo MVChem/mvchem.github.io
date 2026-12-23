@@ -35,7 +35,7 @@
       "dates": "Apr–Sep 2026",
       "description": "Collaborative research in detecting AI-generated images and videos.",
       "bullets": [
-        "Second author of TRACE, studying generative-model velocity responses and temporal consistency for synthetic video detection; submitted to ICLR 2027.",
+        "Second author of TRACE (ICLR 2027), which detects AI-generated videos by analyzing a generative model’s velocity predictions and their consistency across frames.",
         "Second author of ClueAegis, using perceptual clues, forensic skill selection, and evidence-guided reasoning for synthetic image detection; accepted to Findings of EMNLP 2026."
       ],
       "work_ids": ["trace", "clueaegis"]
@@ -47,7 +47,9 @@
       "role": "Remote Research Intern",
       "dates": "Feb 2026–present",
       "description": "Research in multimodal models and medical AI.",
-      "bullets": [],
+      "bullets": [
+        "First author of MedCaseAgent (ICLR 2027), which drafts rare disease case reports from clinical notes and medical images."
+      ],
       "work_ids": ["medworld-jepa", "medcaseagent"]
     },
     {
@@ -81,6 +83,32 @@
   ],
   "papers": [
     {
+      "id": "medcaseagent",
+      "title": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+      "authors": ["Hongkang Chu", "Yifan Shen", "Tianjiao Yu", "Zhuoqing Zhong", "Jianguo Cao", "Meihuan Huang", "Xu Cao"],
+      "venue": "ICLR 2027",
+      "citation": "ICLR 2027",
+      "status": "Accepted",
+      "role": "First Author",
+      "year": "2027",
+      "summary": "MedCaseAgent turns multimodal clinical evidence and unstructured notes into rare disease case reports through patient-level data mining, literature retrieval, and iterative tool-assisted reasoning. The work introduces MedCase-150K and MedCase-Bench, alongside a Qwen3.5-9B model post-trained for case-report generation.",
+      "links": [{"label": "arXiv", "url": "https://arxiv.org/abs/2610.32258"}, {"label": "PDF", "url": "https://arxiv.org/pdf/2610.32258"}],
+      "preview": {"src": "/papers/medcaseagent.webp"}
+    },
+    {
+      "id": "trace",
+      "title": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+      "authors": ["Huangsen Cao", "Hongkang Chu", "Siyao Yu", "Xin Ding", "Jianfeng Dong", "Yongwei Wang"],
+      "venue": "ICLR 2027",
+      "citation": "ICLR 2027",
+      "status": "Accepted",
+      "role": "Second Author",
+      "year": "2027",
+      "summary": "TRACE uses a pretrained Flow Matching video model to probe velocity responses in real and generated videos. It combines trajectory representations with cross-frame consistency to study detection across different video generators.",
+      "links": [{"label": "OpenReview", "url": "https://openreview.net/forum?id=erYE1VciKv"}, {"label": "arXiv", "url": "https://arxiv.org/abs/2609.25775"}, {"label": "Figure 2", "url": "https://arxiv.org/html/2609.25775v1#S3.F2"}],
+      "preview": {"src": "/papers/trace-fig2.webp"}
+    },
+    {
       "id": "acquisition-matched-dmi-mrm",
       "title": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
       "authors": ["Hongkang Chu", "Xinjie Liu", "Gang Chen", "Jinrui Zhao", "Hong Shi", "Elton T. Montrazi", "Xin Zhou", "Maili Liu", "Chaoyang Liu", "Lucio Frydman", "Qingjia Bao"],
@@ -92,32 +120,6 @@
       "summary": "DL-WA-CSI trains a reconstruction network on the weighted-average acquisition model. It uses anatomical MRI and spectral priors to improve the spatial fidelity of deuterium metabolic imaging within a fixed scan time.",
       "links": [{"label": "PDF on GitHub", "url": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"}],
       "preview": {"src": "/papers/acquisition-matched-dmi-mrm-fig2.webp"}
-    },
-    {
-      "id": "medcaseagent",
-      "title": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-      "authors": ["Hongkang Chu", "Yifan Shen", "Tianjiao Yu", "Zhuoqing Zhong", "Jianguo Cao", "Meihuan Huang", "Xu Cao"],
-      "venue": "arXiv, 2026",
-      "citation": "arXiv:2610.32258, 2026",
-      "status": "Preprint",
-      "role": "First Author",
-      "year": "2026",
-      "summary": "MedCaseAgent turns multimodal clinical evidence and unstructured notes into rare disease case reports through patient-level data mining, literature retrieval, and iterative tool-assisted reasoning. The work introduces MedCase-150K and MedCase-Bench, alongside a Qwen3.5-9B model post-trained for case-report generation.",
-      "links": [{"label": "arXiv", "url": "https://arxiv.org/abs/2610.32258"}, {"label": "PDF", "url": "https://arxiv.org/pdf/2610.32258"}],
-      "preview": {"src": "/papers/medcaseagent.webp"}
-    },
-    {
-      "id": "trace",
-      "title": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-      "authors": ["Huangsen Cao", "Hongkang Chu", "Siyao Yu", "Xin Ding", "Jianfeng Dong", "Yongwei Wang"],
-      "venue": "ICLR 2027",
-      "citation": "ICLR 2027 Conference Submission",
-      "status": "Under Review",
-      "role": "Second Author",
-      "year": "2026",
-      "summary": "TRACE uses a pretrained Flow Matching video model to probe velocity responses in real and generated videos. It combines trajectory representations with cross-frame consistency to study detection across different video generators.",
-      "links": [{"label": "OpenReview", "url": "https://openreview.net/forum?id=erYE1VciKv"}, {"label": "arXiv", "url": "https://arxiv.org/abs/2609.25775"}, {"label": "Figure 2", "url": "https://arxiv.org/html/2609.25775v1#S3.F2"}],
-      "preview": {"src": "/papers/trace-fig2.webp"}
     },
     {
       "id": "clueaegis",

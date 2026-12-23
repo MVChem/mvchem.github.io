@@ -199,6 +199,10 @@ def work_path(item: dict) -> str:
     return ('/publications#' if 'authors' in item else '/projects#') + item['id']
 
 
+def work_link(item: dict) -> dict:
+    return el('a', short(item), href=work_path(item))
+
+
 def experience(item: dict, works: dict, compact: bool = False) -> dict:
     body = [el('img', src=item['logo'], alt='', width='36', height='36', loading='lazy', decoding='async',
                cls='timeline__logo'),
@@ -229,7 +233,7 @@ def area(key: str, items: list[dict]) -> dict:
     return el('article',
         el('h3', info['label'], cls='area__title'),
         el('p', info['text'], cls='area__text'),
-        el('ul', *(el('li', el('a', short(x), href=work_path(x)),
+        el('ul', *(el('li', work_link(x),
                          el('span', x.get('year', 'Project'), cls='area__year')) for x in members), cls='area__items'),
         cls='area area--' + info['tone'])
 
@@ -277,17 +281,19 @@ def site(data: dict) -> dict:
             contact_links(data, 'hero__links'), cls='hero__text'),
         cls='hero', aria_label='Introduction')
     news_records = [
-        ('2026-10-23', 'Oct 2026', 'My first-author paper MedCaseAgent is now available on arXiv.', papers['medcaseagent']['links'][0]['url']),
-        ('2026-09-22', 'Sep 2026', 'TRACE is available on arXiv and submitted to ICLR 2027.', papers['trace']['links'][1]['url']),
-        ('2026', '2026', 'ClueAegis was accepted to Findings of EMNLP 2026.', papers['clueaegis']['links'][0]['url']),
-        ('2026-05-11', 'May 2026', 'Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral.', papers['ismrm-2026']['links'][0]['url']),
-        ('2026-04-06', 'Apr 2026', 'Our physics-embedded CycleGAN study is published online in Magnetic Resonance Letters.', papers['mrl-cyclegan']['links'][0]['url']),
-        ('2026-01-29', 'Jan 2026', 'Our NMR phase correction study is published in The Journal of Physical Chemistry Letters.', papers['jpcl-phase-correction']['links'][0]['url']),
-        ('2024-04-19', 'Apr 2024', 'My first-author work on druggable proteins was published in IJMS.', papers['ijms-druggable-proteins']['links'][0]['url']),
+        ('2026-12', 'Dec 2026', work_link(papers['medcaseagent']), ' and ', work_link(papers['trace']),
+         ' were accepted to ', el('strong', 'ICLR 2027'), '.'),
+        ('2026-10-23', 'Oct 2026', external('My first-author paper MedCaseAgent is now available on arXiv.', papers['medcaseagent']['links'][0]['url'])),
+        ('2026-09-22', 'Sep 2026', external('TRACE is available on arXiv.', papers['trace']['links'][1]['url'])),
+        ('2026', '2026', external('ClueAegis was accepted to Findings of EMNLP 2026.', papers['clueaegis']['links'][0]['url'])),
+        ('2026-05-11', 'May 2026', external('Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral.', papers['ismrm-2026']['links'][0]['url'])),
+        ('2026-04-06', 'Apr 2026', external('Our physics-embedded CycleGAN study is published online in Magnetic Resonance Letters.', papers['mrl-cyclegan']['links'][0]['url'])),
+        ('2026-01-29', 'Jan 2026', external('Our NMR phase correction study is published in The Journal of Physical Chemistry Letters.', papers['jpcl-phase-correction']['links'][0]['url'])),
+        ('2024-04-19', 'Apr 2024', external('My first-author work on druggable proteins was published in IJMS.', papers['ijms-druggable-proteins']['links'][0]['url'])),
     ]
     news = el('ol', *(el('li', el('time', label, datetime=date, cls='news__date'),
-                             el('p', external(text, url), cls='news__text'), cls='news__item')
-                      for date, label, text, url in news_records), cls='news')
+                             el('p', *content, cls='news__text'), cls='news__item')
+                      for date, label, *content in news_records), cls='news')
     home = el('main', hero,
         section('News', 'news', news),
         section('Selected Projects', 'selected-projects', el('div', *(card(x) for x in projects), cls='cards'),
@@ -322,7 +328,7 @@ def site(data: dict) -> dict:
         '/teaching': page('Teaching', 'Teaching information will be added here.', kind='teaching'),
         '/talks': page('Personal', 'More about me soon.', kind='personal'),
     }
-    return {'source': 'https://chuhongkang.com/', 'captured_at': '2026-11-23', 'name': data['name'],
+    return {'source': 'https://chuhongkang.com/', 'captured_at': '2026-12-23', 'name': data['name'],
         'institution': data['institution'], 'profile': profile_card(data),
         'navigation': [{'label': label, 'path': path} for label, path in [('About', '/about'), ('Research', '/researches'),
             ('Publications', '/publications'), ('Projects', '/projects')]],

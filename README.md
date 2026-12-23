@@ -8,7 +8,7 @@
 
 - About：本人介绍、研究方向、新闻、精选项目、全部论文和简要研究经历。
 - Research：四个研究方向卡片（MR 成像与波谱、合成媒体检测、多模态与医学 AI、蛋白质语言模型，各列出相关论文和项目），以及中科院 / 国科大、浙大合作、UIUC 远程研究实习和本科研究经历的时间线和教育经历。
-- Publications：按年份分组，含 MRM 投稿、MedCaseAgent、TRACE、ClueAegis、MRL、赵传文一作的 JPCL、本人一作的 ISMRM 2026 Power Pitch Oral 和本科 IJMS 论文；保留完整作者顺序和明确状态，每篇可展开 Summary。
+- Publications：按年份分组，2027 年列出 ICLR 录用的 MedCaseAgent 和 TRACE。其余论文包括 MRM 投稿、ClueAegis、MRL、赵传文一作的 JPCL、本人一作的 ISMRM 2026 Power Pitch Oral 和本科 IJMS 论文。每篇保留完整作者顺序和状态，可展开 Summary。
 - Projects：MedWorld-JEPA、VideoAudience、Vertebrae Study 和四个已有公开成果的研究项目，以等大卡片双栏排列。
 - Vertebrae Study：`/projects/vertebrae/` 的椎骨分割研究展示，副标题为 SuPreM vertebrae segmentation and postprocessing。包含两例官方CT的前后对比、改动定位、窗宽窗位、标签筛选、真实3D曲面和逐椎骨统计。任务来源注明 JHU 的 Zongwei Zhou 实验室和 SuPreM / AbdomenAtlasDemo；明确区分后处理改动与准确率评价。旧 `/demo/` 链接自动跳转到新地址，保留查询参数和锚点。
 - CV / Resume：按本人要求从导航、页面、下载和公开 API 数据中移除。原本站 PDF 与预览仅保留在本地 `artifacts/documents/`，不会发布。
@@ -16,7 +16,7 @@
 
 顶栏导航固定在页面上方，手机上收为菜单。导航支持手机菜单、Escape 关闭、历史返回和论文锚点（研究经历中的论文标签跳到 Publications 对应条目）。页面使用 React + TypeScript + Vite；FastAPI 的 `/api/reference.json` 提供经过 Pydantic 验证的内容数据。前端使用根据内容生成的版本号读取 API，防止更新后继续显示旧的缓存标签。兼容入口 `/api/site.json` 返回同一份本人内容，旧的演示数据不再发布。
 
-按本人 2026-10-26 的要求公开 MedCaseAgent 预印本（arXiv:2610.32258），在首页新闻、精选论文、Research、Publications 和 Projects 中展示，保留完整作者顺序并标为 Preprint。论文和 PDF 使用 arXiv 原链接。旧 MDLE 演示附件仍不进入网站发布目录。
+2026 年 12 月更新了 MedCaseAgent（一作）和 TRACE（二作）的 ICLR 2027 录用信息。首页新闻中的论文名分别链接到 Publications 的对应条目。MedCaseAgent 保留 arXiv 论文和 PDF 原链接，TRACE 保留 OpenReview、arXiv 和 Figure 2 链接。旧 MDLE 演示附件仍不进入网站发布目录。
 
 ## 论文预览图（2026-11-23）
 

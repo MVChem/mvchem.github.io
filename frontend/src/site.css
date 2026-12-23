@@ -205,7 +205,7 @@ button { font: inherit; }
 .news__item { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 16px; padding: 9px 0; border-bottom: 1px dashed var(--line); }
 .news__item:last-child { border-bottom: 0; }
 .news__date { color: var(--ink-3); font-size: 14px; font-variant-numeric: tabular-nums; line-height: 1.75; }
-.news__text a { color: var(--ink); text-decoration: none; }
+.news__text a:only-child { color: var(--ink); text-decoration: none; }
 .news__text a:hover { color: var(--accent); text-decoration: underline; }
 
 /* Project cards */

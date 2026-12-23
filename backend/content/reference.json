@@ -1,6 +1,6 @@
 {
   "source": "https://chuhongkang.com/",
-  "captured_at": "2026-11-23",
+  "captured_at": "2026-12-23",
   "name": "Hongkang Chu",
   "institution": "UCAS",
   "profile": {
@@ -824,6 +824,87 @@
                       "kind": "element",
                       "tag": "time",
                       "attrs": {
+                        "datetime": "2026-12",
+                        "class": "news__date"
+                      },
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "Dec 2026"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "p",
+                      "attrs": {
+                        "class": "news__text"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/publications#medcaseagent"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "MedCaseAgent"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": " and "
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/publications#trace"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "TRACE"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": " were accepted to "
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "strong",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "ICLR 2027"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "news__item"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "time",
+                      "attrs": {
                         "datetime": "2026-10-23",
                         "class": "news__date"
                       },
@@ -899,7 +980,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "TRACE is available on arXiv and submitted to ICLR 2027."
+                              "text": "TRACE is available on arXiv."
                             }
                           ]
                         }
@@ -1589,6 +1670,459 @@
                   "tag": "li",
                   "attrs": {
                     "class": "pub",
+                    "id": "selected-medcaseagent"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/medcaseagent.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "data-link": "https://arxiv.org/abs/2610.32258"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/medcaseagent.webp",
+                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                            "width": "1800",
+                            "height": "998",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yifan Shen"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Tianjiao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Zhuoqing Zhong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianguo Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Meihuan Huang"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xu Cao"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "role"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "First author"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/pdf/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "PDF"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
+                    "id": "selected-trace"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/trace-fig2.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/trace-fig2.webp",
+                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                            "width": "1309",
+                            "height": "425",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Huangsen Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Siyao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xin Ding"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianfeng Dong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yongwei Wang"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2609.25775",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Figure 2"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
                     "id": "selected-acquisition-matched-dmi-mrm"
                   },
                   "children": [
@@ -1820,459 +2354,6 @@
                                 {
                                   "kind": "text",
                                   "text": "PDF on GitHub"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "selected-medcaseagent"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/medcaseagent.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/medcaseagent.webp",
-                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                            "width": "1800",
-                            "height": "998",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yifan Shen"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Tianjiao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Zhuoqing Zhong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianguo Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Meihuan Huang"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xu Cao"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv:2610.32258, 2026"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--preprint"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Preprint"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/pdf/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "selected-trace"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/trace-fig2.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/trace-fig2.webp",
-                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                            "width": "1309",
-                            "height": "425",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "Huangsen Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Siyao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xin Ding"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianfeng Dong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yongwei Wang"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "ICLR 2027 Conference Submission"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--review"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Under Review"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "OpenReview"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2609.25775",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Figure 2"
                                 }
                               ]
                             }
@@ -4573,6 +4654,87 @@
                       "kind": "element",
                       "tag": "time",
                       "attrs": {
+                        "datetime": "2026-12",
+                        "class": "news__date"
+                      },
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "Dec 2026"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "p",
+                      "attrs": {
+                        "class": "news__text"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/publications#medcaseagent"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "MedCaseAgent"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": " and "
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/publications#trace"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "TRACE"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": " were accepted to "
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "strong",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "ICLR 2027"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "news__item"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "time",
+                      "attrs": {
                         "datetime": "2026-10-23",
                         "class": "news__date"
                       },
@@ -4648,7 +4810,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "TRACE is available on arXiv and submitted to ICLR 2027."
+                              "text": "TRACE is available on arXiv."
                             }
                           ]
                         }
@@ -5338,6 +5500,459 @@
                   "tag": "li",
                   "attrs": {
                     "class": "pub",
+                    "id": "selected-medcaseagent"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/medcaseagent.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "data-link": "https://arxiv.org/abs/2610.32258"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/medcaseagent.webp",
+                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                            "width": "1800",
+                            "height": "998",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yifan Shen"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Tianjiao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Zhuoqing Zhong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianguo Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Meihuan Huang"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xu Cao"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "role"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "First author"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/pdf/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "PDF"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
+                    "id": "selected-trace"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/trace-fig2.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/trace-fig2.webp",
+                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                            "width": "1309",
+                            "height": "425",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Huangsen Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Siyao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xin Ding"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianfeng Dong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yongwei Wang"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2609.25775",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Figure 2"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
                     "id": "selected-acquisition-matched-dmi-mrm"
                   },
                   "children": [
@@ -5569,459 +6184,6 @@
                                 {
                                   "kind": "text",
                                   "text": "PDF on GitHub"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "selected-medcaseagent"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/medcaseagent.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/medcaseagent.webp",
-                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                            "width": "1800",
-                            "height": "998",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yifan Shen"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Tianjiao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Zhuoqing Zhong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianguo Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Meihuan Huang"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xu Cao"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv:2610.32258, 2026"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--preprint"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Preprint"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/pdf/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "selected-trace"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/trace-fig2.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/trace-fig2.webp",
-                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                            "width": "1309",
-                            "height": "425",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "Huangsen Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Siyao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xin Ding"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianfeng Dong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yongwei Wang"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "ICLR 2027 Conference Submission"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--review"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Under Review"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "OpenReview"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2609.25775",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Figure 2"
                                 }
                               ]
                             }
@@ -8173,7 +8335,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "2026"
+                                  "text": "2027"
                                 }
                               ]
                             }
@@ -8283,7 +8445,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "2026"
+                                  "text": "2027"
                                 }
                               ]
                             }
@@ -8845,7 +9007,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Second author of TRACE, studying generative-model velocity responses and temporal consistency for synthetic video detection; submitted to ICLR 2027."
+                              "text": "Second author of TRACE (ICLR 2027), which detects AI-generated videos by analyzing a generative model’s velocity predictions and their consistency across frames."
                             }
                           ]
                         },
@@ -8981,6 +9143,26 @@
                         {
                           "kind": "text",
                           "text": "Research in multimodal models and medical AI."
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "ul",
+                      "attrs": {
+                        "class": "timeline__list"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "li",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "First author of MedCaseAgent (ICLR 2027), which drafts rare disease case reports from clinical notes and medical images."
+                            }
+                          ]
                         }
                       ]
                     },
@@ -9388,6 +9570,564 @@
           "tag": "section",
           "attrs": {
             "class": "section",
+            "id": "year-2027",
+            "aria-labelledby": "year-2027-title"
+          },
+          "children": [
+            {
+              "kind": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "section__head"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "h2",
+                  "attrs": {
+                    "class": "section__title",
+                    "id": "year-2027-title"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "ol",
+              "attrs": {
+                "class": "pubs"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
+                    "id": "medcaseagent"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/medcaseagent.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                        "data-link": "https://arxiv.org/abs/2610.32258"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/medcaseagent.webp",
+                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
+                            "width": "1800",
+                            "height": "998",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yifan Shen"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Tianjiao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Zhuoqing Zhong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianguo Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Meihuan Huang"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xu Cao"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "role"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "First author"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/pdf/2610.32258",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "PDF"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "details",
+                          "attrs": {
+                            "class": "pub__summary"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Summary"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedCaseAgent turns multimodal clinical evidence and unstructured notes into rare disease case reports through patient-level data mining, literature retrieval, and iterative tool-assisted reasoning. The work introduces MedCase-150K and MedCase-Bench, alongside a Qwen3.5-9B model post-trained for case-report generation."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "li",
+                  "attrs": {
+                    "class": "pub",
+                    "id": "trace"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/papers/trace-fig2.webp",
+                        "class": "frame frame--zoom pub__figure",
+                        "data-zoom": "",
+                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "src": "/papers/trace-fig2.webp",
+                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
+                            "width": "1309",
+                            "height": "425",
+                            "loading": "lazy",
+                            "decoding": "async"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "pub__body"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "h3",
+                          "attrs": {
+                            "class": "pub__title"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__authors"
+                          },
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Huangsen Cao"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "strong",
+                              "attrs": {
+                                "class": "me"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Hongkang Chu"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Siyao Yu"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Xin Ding"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Jianfeng Dong"
+                            },
+                            {
+                              "kind": "text",
+                              "text": ", "
+                            },
+                            {
+                              "kind": "text",
+                              "text": "Yongwei Wang"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "pub__venue"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "pub__venue-name"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "ICLR 2027"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "status status--done"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Accepted"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=erYE1VciKv",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/abs/2609.25775",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "arXiv"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Figure 2"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "details",
+                          "attrs": {
+                            "class": "pub__summary"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Summary"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "TRACE uses a pretrained Flow Matching video model to probe velocity responses in real and generated videos. It combines trajectory representations with cross-frame consistency to study detection across different video generators."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "element",
+          "tag": "section",
+          "attrs": {
+            "class": "section",
             "id": "year-2026",
             "aria-labelledby": "year-2026-title"
           },
@@ -9689,521 +10429,6 @@
                                 {
                                   "kind": "text",
                                   "text": "DL-WA-CSI trains a reconstruction network on the weighted-average acquisition model. It uses anatomical MRI and spectral priors to improve the spatial fidelity of deuterium metabolic imaging within a fixed scan time."
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "medcaseagent"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/medcaseagent.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/medcaseagent.webp",
-                            "alt": "Figure from MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                            "width": "1800",
-                            "height": "998",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yifan Shen"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Tianjiao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Zhuoqing Zhong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianguo Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Meihuan Huang"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xu Cao"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv:2610.32258, 2026"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--preprint"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Preprint"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/pdf/2610.32258",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "details",
-                          "attrs": {
-                            "class": "pub__summary"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "summary",
-                              "attrs": {},
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Summary"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "p",
-                              "attrs": {},
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedCaseAgent turns multimodal clinical evidence and unstructured notes into rare disease case reports through patient-level data mining, literature retrieval, and iterative tool-assisted reasoning. The work introduces MedCase-150K and MedCase-Bench, alongside a Qwen3.5-9B model post-trained for case-report generation."
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "li",
-                  "attrs": {
-                    "class": "pub",
-                    "id": "trace"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "a",
-                      "attrs": {
-                        "href": "/papers/trace-fig2.webp",
-                        "class": "frame frame--zoom pub__figure",
-                        "data-zoom": "",
-                        "data-caption": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "aria-label": "Enlarge figure: TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                        "data-link": "https://openreview.net/forum?id=erYE1VciKv"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "img",
-                          "attrs": {
-                            "src": "/papers/trace-fig2.webp",
-                            "alt": "Figure from TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection",
-                            "width": "1309",
-                            "height": "425",
-                            "loading": "lazy",
-                            "decoding": "async"
-                          },
-                          "children": []
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "pub__body"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "h3",
-                          "attrs": {
-                            "class": "pub__title"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "TRACE: Trajectory Representation and Consistency Estimation for AI-Generated Video Detection"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__authors"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "Huangsen Cao"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "strong",
-                              "attrs": {
-                                "class": "me"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Hongkang Chu"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Siyao Yu"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Xin Ding"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Jianfeng Dong"
-                            },
-                            {
-                              "kind": "text",
-                              "text": ", "
-                            },
-                            {
-                              "kind": "text",
-                              "text": "Yongwei Wang"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "p",
-                          "attrs": {
-                            "class": "pub__venue"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "pub__venue-name"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "ICLR 2027 Conference Submission"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "status status--review"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Under Review"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://openreview.net/forum?id=erYE1VciKv",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "OpenReview"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/abs/2609.25775",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "arXiv"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://arxiv.org/html/2609.25775v1#S3.F2",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Figure 2"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "details",
-                          "attrs": {
-                            "class": "pub__summary"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "summary",
-                              "attrs": {},
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "Summary"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "p",
-                              "attrs": {},
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "TRACE uses a pretrained Flow Matching video model to probe velocity responses in real and generated videos. It combines trajectory representations with cross-frame consistency to study detection across different video generators."
                                 }
                               ]
                             }
@@ -12177,12 +12402,12 @@
                           "kind": "element",
                           "tag": "span",
                           "attrs": {
-                            "class": "status status--preprint"
+                            "class": "status status--done"
                           },
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Preprint"
+                              "text": "Accepted"
                             }
                           ]
                         }
@@ -12234,7 +12459,7 @@
                       "children": [
                         {
                           "kind": "text",
-                          "text": "arXiv, 2026 · First Author"
+                          "text": "ICLR 2027 · First Author"
                         }
                       ]
                     },
@@ -12349,12 +12574,12 @@
                           "kind": "element",
                           "tag": "span",
                           "attrs": {
-                            "class": "status status--review"
+                            "class": "status status--done"
                           },
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Under Review"
+                              "text": "Accepted"
                             }
                           ]
                         }
