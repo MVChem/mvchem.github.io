@@ -1096,7 +1096,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral."
+                              "text": "Our work on weighted-average CSI was accepted at ISMRM 2026."
                             }
                           ]
                         }
@@ -1237,7 +1237,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "My first-author work on druggable proteins was published in IJMS."
+                              "text": "Our study of druggable proteins was published in IJMS."
                             }
                           ]
                         }
@@ -1613,8 +1613,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -1669,19 +1668,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -1695,31 +1683,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -1743,8 +1706,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -1799,19 +1761,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -1825,31 +1776,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -1965,7 +1891,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -2001,7 +1927,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -2139,6 +2065,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -2418,7 +2360,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -2454,7 +2396,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -2628,7 +2570,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -2636,7 +2578,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -3590,25 +3532,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -3785,19 +3714,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -5209,7 +5125,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral."
+                              "text": "Our work on weighted-average CSI was accepted at ISMRM 2026."
                             }
                           ]
                         }
@@ -5350,7 +5266,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "My first-author work on druggable proteins was published in IJMS."
+                              "text": "Our study of druggable proteins was published in IJMS."
                             }
                           ]
                         }
@@ -5726,8 +5642,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -5782,19 +5697,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -5808,31 +5712,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -5856,8 +5735,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -5912,19 +5790,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -5938,31 +5805,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -6078,7 +5920,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -6114,7 +5956,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -6252,6 +6094,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -6531,7 +6389,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -6567,7 +6425,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -6741,7 +6599,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -6749,7 +6607,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -7703,25 +7561,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -7898,19 +7743,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -9590,7 +9422,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information; first-author ISMRM 2026 Power Pitch Oral."
+                              "text": "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information. The abstract was accepted at ISMRM 2026."
                             }
                           ]
                         },
@@ -10077,7 +9909,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos; first-author IJMS publication in 2024."
+                              "text": "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos. The study appeared in IJMS in 2024."
                             }
                           ]
                         }
@@ -10396,7 +10228,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -10432,7 +10264,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -10570,6 +10402,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -10954,7 +10802,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -10990,7 +10838,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -11164,7 +11012,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -11172,7 +11020,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -12250,25 +12098,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -12340,7 +12175,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps. This first-author work was selected for the ISMRM 2026 Power Pitch Oral session on AI Methods."
+                                  "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps."
                                 }
                               ]
                             }
@@ -12519,19 +12354,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -13492,8 +13314,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -13548,19 +13369,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -13574,31 +13384,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -13622,8 +13407,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -13678,19 +13462,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -13704,31 +13477,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -14026,7 +13774,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -14097,7 +13845,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -14143,6 +13891,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -14607,12 +14371,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -14651,7 +14415,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps. This first-author work was selected for the ISMRM 2026 Power Pitch Oral session on AI Methods."
+                              "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps."
                             }
                           ]
                         },
@@ -14664,7 +14428,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "ISMRM 2026 · First Author"
+                              "text": "ISMRM 2026"
                             }
                           ]
                         },
