@@ -6,8 +6,8 @@
   "email": "chuhongkang25@mails.ucas.ac.cn",
   "github": "https://github.com/MVChem",
   "openreview": "https://openreview.net/profile?id=~Hongkang_Chu2",
-  "interests": "Multimodal learning; AI agents; synthetic image and video detection; MRI and MRSI reconstruction",
-  "intro": "I am a master's student in Computer Science at UCAS. My work spans multimodal learning, synthetic image and video detection, and deep learning for magnetic resonance imaging and spectroscopy.",
+  "interests": "Embodied AI; multimodal agents; video understanding; synthetic media forensics; MRI and MRSI",
+  "intro": "I study how agents decide what to do next. I use first-person video to study navigation and train robot arms to grasp objects and type on a keyboard. I also work on medical imaging and synthetic media detection.",
   "education": [
     {"institution": "University of the Chinese Academy of Sciences", "degree": "Master's student, Computer Science", "dates": "2025–present", "details": "Expected graduation: 2028."},
     {"institution": "Shanghai Ocean University", "degree": "Bachelor's degree, Computer Science and Technology", "dates": "2021–2025", "details": "Undergraduate research in protein language models."}
@@ -66,6 +66,105 @@
     }
   ],
   "research_projects": [
+    {
+      "id": "ego2agent",
+      "title": "Ego2Agent: Learning from First-Person Video",
+      "summary": "How does an agent know when it’s stuck? I use first-person recordings and a virtual apartment to study how motion and contact feedback affect the next step.",
+      "preview": {"src": "/experiments/apartment.jpg", "alt": "Overhead view of the apartment used for the navigation task", "fit": "cover"},
+      "links": [{"label": "Compare four decisions", "url": "/projects/embodied/#ego2agent"}],
+      "study": {
+        "label": "Ego2Agent",
+        "heading": "What happens when a step fails?",
+        "ongoing": true,
+        "text": [
+          "I recorded everyday tasks with a head-mounted DJI Osmo Action 5 Pro. From 27 recordings, I selected five sequences and annotated actions alongside their effects, such as trying several switches before the room lights up.",
+          "In a Godot apartment, I asked a vision-language agent to reach the desk in the study. Its last forward command produced a collision and zero displacement. I replayed the same frame with four combinations of feedback."
+        ],
+        "image": "/experiments/blocked.jpg",
+        "alt": "The agent’s view at the blocked step, facing the edge of a shelf",
+        "caption": "The same camera frame was used in all four replays.",
+        "feedback": [
+          {"action": "Walk forward", "reason": "The agent assumed the study doorway was straight ahead."},
+          {"action": "Switch to the overhead view", "reason": "With zero displacement reported, the agent asked to see the apartment layout."},
+          {"action": "Switch to the overhead view", "reason": "Contact alone also prompted the agent to look for the doorway from above."},
+          {"action": "Walk forward", "reason": "The agent identified the shelf as an obstacle, then repeated the blocked command."}
+        ]
+      }
+    },
+    {
+      "id": "so-arm101",
+      "title": "SO-ARM101: Learning to Grasp a Carton",
+      "summary": "I fine-tuned the π0.5 action expert on 12 demonstrations. After camera-guided alignment, the arm lifted a carton and held it for 1.1 seconds in a recorded trial.",
+      "preview": {"src": "/experiments/so-arm101.jpg", "alt": "The wrist and workspace cameras show the SO-ARM101 holding a carton", "fit": "cover"},
+      "links": [{"label": "View the grasp and simulation", "url": "/projects/embodied/#so-arm101"}],
+      "study": {
+        "label": "SO-ARM101",
+        "heading": "From a demonstration to a grasp",
+        "text": [
+          "I aligned two camera streams with joint commands from 12 demonstrations (4,929 frames), then fine-tuned the π0.5 action expert with LeRobot.",
+          "On 48 windows from two held-out trajectories, mean absolute error for the next second of joint commands fell from 5.08% to 0.71% of calibrated joint travel.",
+          "On the physical arm, a camera guided the gripper to the rim. The policy then closed the gripper and lifted the carton. Two cameras confirmed a 1.1-second hold in one trial."
+        ],
+        "image": "/experiments/so-arm101.jpg",
+        "alt": "Two simultaneous views of the physical arm grasping the carton",
+        "caption": "The physical trial, seen from the wrist and the workbench.",
+        "video": "/experiments/grasp.mp4",
+        "poster": "/experiments/grasp.jpg",
+        "videoCaption": "MuJoCo simulation of a separate cube-lifting task.",
+        "simulation": [
+          "A pretrained policy moves the arm toward a 3 cm cube. Inverse kinematics aligns the gripper for the final approach. I count a lift when both jaws maintain contact for nine control frames and the cube rises at least 4 cm.",
+          "The arm lifted the cube from three starting positions. Peak lifts were 7.2, 7.2 and 7.5 cm."
+        ]
+      }
+    },
+    {
+      "id": "supersensing",
+      "title": "Embodied Spatial Supersensing",
+      "summary": "Can an agent predict where a familiar object will come back into view? I compare routes based on predicted views with routes that follow the remembered direction of the object.",
+      "preview": {"src": "/experiments/visibility.svg", "alt": "A floor plan shows a blocked sightline and a second viewpoint with a clear view of a plant", "fit": "cover"},
+      "links": [{"label": "Explore the navigation task", "url": "/projects/embodied/#supersensing"}],
+      "study": {
+        "label": "Spatial memory",
+        "name": "Embodied Spatial Supersensing",
+        "heading": "Finding an object again",
+        "ongoing": true,
+        "text": [
+          "A robot sees a plant while exploring a room. Later, a divider hides the plant. Where should the robot move to see it again?",
+          "In simulated homes, I use visual and geometric features from earlier observations to predict which views could reveal the target. I compare those choices with a simpler rule that heads toward its remembered location.",
+          "Two choices of viewpoint can still lead to the same first step. I track the chosen viewpoint, the first action, the route and the final view separately."
+        ],
+        "image": "/experiments/visibility.svg",
+        "alt": "Moving sideways opens a line of sight past a partition to a plant",
+        "caption": "Illustration of the task. A short sideways move can bring the target back into view."
+      }
+    },
+    {
+      "id": "robot-typing",
+      "title": "Robot Typing and Error Recovery",
+      "summary": "I measured 11 keys on a physical keyboard and recreated their travel in MuJoCo. A fine-tuned model chose the next key and completed five simulated commands, including three that started with a typo.",
+      "preview": {"src": "/experiments/typing.jpg", "alt": "Bench and wrist views of a simulated SO-101 typing on a keyboard", "fit": "cover"},
+      "links": [{"label": "Watch the typing replay", "url": "/projects/embodied/#robot-typing"}],
+      "study": {
+        "label": "Robot typing",
+        "name": "SO-101 · MuJoCo",
+        "heading": "When should a robot press Delete?",
+        "text": [
+          "I calibrated 11 key positions and stroke depths on a physical keyboard. The SO-101 typed and ran “echo hello world” on the computer. I used those measurements to simulate the finger pressing spring-loaded keys in MuJoCo.",
+          "Qwen3.5-9B chooses the next key from the target command and the text already typed. A separate controller moves the arm. After LoRA fine-tuning on 1,430 examples, next-key accuracy rose from 82.5% to 99.4% across 354 validation decisions.",
+          "Both models completed two commands from an empty terminal. Only the fine-tuned model corrected the three commands that began with a typo."
+        ],
+        "video": "/experiments/typing.mp4",
+        "poster": "/experiments/typing.jpg",
+        "videoCaption": "MuJoCo replay of the clean command. The terminal updates when the simulated finger depresses a key."
+      }
+    },
+    {
+      "id": "vidfm3d",
+      "title": "VidFM3D: A Single-Scene Reproduction",
+      "summary": "I trained a geometry head on four views from the VGGT kitchen example, keeping V-JEPA 2.1 frozen. The figure compares predicted depth with VGGT pseudo-labels on the same training views.",
+      "preview": {"src": "/experiments/geometry.png", "alt": "Four input views of a toy bulldozer and their reference and predicted depths", "fit": "cover"},
+      "links": [{"label": "Original paper", "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_How_Much_3D_Do_Video_Foundation_Models_Encode_CVPR_2026_paper.html"}, {"label": "Original code", "url": "https://github.com/zxhuang1698/VidFM3D"}]
+    },
     {
       "id": "medworld-jepa",
       "title": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",

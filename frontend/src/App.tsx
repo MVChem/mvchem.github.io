@@ -91,7 +91,7 @@ export default function App() {
       <a className="brand" href="/">{site.name}</a>
       <button ref={toggle} className="nav-toggle" type="button" aria-expanded={menuOpen} aria-controls="site-navigation" onClick={() => setMenuOpen(open => !open)}><span>Menu</span><span className="nav-toggle__icon" aria-hidden="true" /></button>
       <nav id="site-navigation" className={`nav${menuOpen ? ' is-open' : ''}`} aria-label="Main navigation"><ul>{site.navigation.map(item => {
-        const active = current === item.path || home && item.path === '/about'
+        const active = current === item.path || current.startsWith(item.path + '/') || home && item.path === '/about'
         return <li key={item.path}><a href={item.path} className={`nav__link${active ? ' is-active' : ''}`} aria-current={active ? 'page' : undefined}>{item.label}</a></li>
       })}</ul></nav>
     </div></header>

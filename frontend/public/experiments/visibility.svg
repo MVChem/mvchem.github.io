@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Moving to see past a partition</title>
+  <desc id="desc">A plant is hidden behind a short wall. The camera moves sideways until it has a clear view of the plant.</desc>
+  <defs>
+    <pattern id="tiles" width="41" height="41" patternUnits="userSpaceOnUse">
+      <path d="M0 41V0H41" stroke="#d4dbe1" stroke-width="1.6" fill="none"/>
+    </pattern>
+    <g id="room">
+      <rect x="0" y="0" width="402" height="342" rx="12" fill="#fffcf6"/>
+      <rect x="0" y="0" width="402" height="342" rx="12" fill="url(#tiles)"/>
+      <path d="M80 342H10Q0 342 0 332V10Q0 0 10 0H392Q402 0 402 10V332Q402 342 392 342H203" fill="none" stroke="#6c7b88" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M80 342V232Q190 232 190 342" stroke="#b6bdc2" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+      <path d="M80 342V232" stroke="#798994" stroke-width="6"/>
+      <g fill="#ecddc8" stroke="#beac94" stroke-width="2.5">
+        <rect x="25" y="23" width="92" height="122" rx="12"/>
+        <rect x="38" y="35" width="66" height="39" rx="7" fill="#fff9f1"/>
+        <rect x="21" y="79" width="100" height="68" rx="10" fill="#d4dfea" stroke="#9aaaaf"/>
+        <rect x="278" y="22" width="98" height="51" rx="6"/>
+        <rect x="301" y="57" width="48" height="44" rx="12" fill="#f3e5d3"/>
+      </g>
+      <g transform="translate(201 77)">
+        <circle r="22" fill="#ce8356" stroke="#ab683c" stroke-width="4"/>
+        <g fill="#559369" stroke="#356f49" stroke-width="2">
+          <ellipse rx="10" ry="23" cy="-17"/><ellipse rx="10" ry="24" cy="-16" transform="rotate(70)"/>
+          <ellipse rx="11" ry="25" cy="-14" transform="rotate(140)"/><ellipse rx="10" ry="24" cy="-14" transform="rotate(212)"/>
+          <ellipse rx="11" ry="22" cy="-17" transform="rotate(290)"/>
+          <ellipse rx="10" ry="22" cy="-9" transform="rotate(320)" fill="#96b766"/>
+        </g>
+      </g>
+      <path d="M5 176H235" fill="none" stroke="#6c7b88" stroke-width="14"/>
+    </g>
+    <g id="eye" fill="#266592" stroke="#fff" stroke-width="4">
+      <path d="M-13 -12L0 -35L13 -12Z"/><circle r="16"/>
+    </g>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1L6 4L1 7" fill="none" stroke="#266592" stroke-width="1.8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="480" fill="#f6f5f0"/>
+  <g font-family="system-ui, sans-serif" font-size="26" font-weight="600" text-anchor="middle">
+    <text x="251" y="60" fill="#953b5d">Target hidden</text>
+    <text x="709" y="60" fill="#246840">Target in view</text>
+  </g>
+  <g transform="translate(50 92)">
+    <use href="#room"/>
+    <path d="M201 280L153 183H235Z" fill="#6bb0dc" fill-opacity=".35"/>
+    <path d="M201 255V183" stroke="#af4568" stroke-width="4" stroke-dasharray="7 7"/>
+    <use href="#eye" x="201" y="280"/>
+    <path d="M190 165L212 187M212 165L190 187" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M190 165L212 187M212 165L190 187" stroke="#b54364" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(508 92)">
+    <use href="#room"/>
+    <path d="M345 280L176 132L266 48Z" fill="#6bb0dc" fill-opacity=".3"/>
+    <path d="M330 258L225 110" stroke="#2c7745" stroke-width="4" stroke-dasharray="7 7"/>
+    <circle cx="201" cy="77" r="46" fill="none" stroke="#388552" stroke-width="4"/>
+    <circle cx="201" cy="280" r="13" fill="#e2edf6" stroke="#7196b4" stroke-dasharray="5 5" stroke-width="3"/>
+    <path d="M227 280H306" stroke="#266592" stroke-width="4" marker-end="url(#arrow)"/>
+    <use href="#eye" transform="translate(345 280) rotate(-35)"/>
+  </g>
+</svg>

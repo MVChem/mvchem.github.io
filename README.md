@@ -2,14 +2,15 @@
 
 储红康（Hongkang Chu）的学术主页。2026-11-23 起使用本站自己的版式（`frontend/src/site.css`），不再沿用 chenfangcs.com 的参考样式：首页顶部为头像、简介、研究方向标签和联系方式，各页为单栏正文，页脚显示联系卡片；支持浅色和深色模式。头像使用本人提供的 `frontend/public/photos/chuhongkang-centered.png`，在首页 200px（手机 112px）的圆形区域中采用突出脸部的大头照裁切，原图保持不变。
 
-项目保存位置：`/home/data2/chk/workspace/2026/10/01/chenfang-homepage`。
+网站源码位于 `MVChem/mvchem.github.io` 的 `main` 分支，GitHub Pages 从 `gh-pages` 分支发布。
 
 ## 页面和交互
 
 - About：本人介绍、研究方向、新闻、精选项目、全部论文和简要研究经历。
-- Research：四个研究方向卡片（MR 成像与波谱、合成媒体检测、多模态与医学 AI、蛋白质语言模型，各列出相关论文和项目），以及中科院 / 国科大、浙大合作、UIUC 远程研究实习和本科研究经历的时间线和教育经历。
+- Research：六个研究方向卡片（具身智能、MR 成像与波谱、合成媒体检测、多模态与医学 AI、蛋白质语言模型、视频理解与三维视觉），以及中科院 / 国科大、浙大合作、UIUC 远程研究实习和本科研究经历的时间线和教育经历。
 - Publications：按年份分组，2027 年列出 ICLR 录用的 MedCaseAgent 和 TRACE。其余论文包括 MRM 投稿、ClueAegis、MRL、赵传文一作的 JPCL、本人一作的 ISMRM 2026 Power Pitch Oral 和本科 IJMS 论文。每篇保留完整作者顺序和状态，可展开 Summary。
-- Projects：MedWorld-JEPA、VideoAudience、Vertebrae Study 和四个已有公开成果的研究项目，以等大卡片双栏排列。
+- [Projects](https://chuhongkang.com/projects/) 按具身智能、视觉与医学 AI、论文分组，沿用双栏卡片。首页精选 Ego2Agent、SO-ARM101、MedWorld-JEPA 和 VideoAudience。
+- [具身实验页](https://chuhongkang.com/projects/embodied/) 展示 Ego2Agent 的四次固定画面回放、SO-ARM101 真机与仿真、空间记忆任务示意图和键盘输入回放。项目简介和实验文字来自 `backend/content/public_profile.json`，素材在 `frontend/public/experiments/`。导航实验按无反馈、里程计、碰撞、两者都有的顺序读取四次决策，访客切换反馈即可对比。两个视频均为本地仿真结果，按需播放。
 - Vertebrae Study：`/projects/vertebrae/` 的椎骨分割研究展示，副标题为 SuPreM vertebrae segmentation and postprocessing。包含两例官方CT的前后对比、改动定位、窗宽窗位、标签筛选、真实3D曲面和逐椎骨统计。任务来源注明 JHU 的 Zongwei Zhou 实验室和 SuPreM / AbdomenAtlasDemo；明确区分后处理改动与准确率评价。旧 `/demo/` 链接自动跳转到新地址，保留查询参数和锚点。
 - CV / Resume：按本人要求从导航、页面、下载和公开 API 数据中移除。原本站 PDF 与预览仅保留在本地 `artifacts/documents/`，不会发布。
 - Teaching / Personal：暂无本人确认的内容，不出现在导航；旧网址保留空状态。
@@ -20,7 +21,7 @@
 
 ## 论文预览图（2026-11-23）
 
-所有论文和项目图片使用同一个 2:1 图框，整图按原比例居中显示（`object-fit: contain`），不裁切、不拉伸。点击图片在本页打开大图（Escape 或点击背景关闭，附论文链接），点击标题打开论文首个链接。预览图取自论文本身的公开图：
+论文和项目图片使用同一个 2:1 图框。具身项目卡片直达实验页，VidFM3D 的卡片展示局部，点击可看完整结果。论文预览按原比例居中显示（`object-fit: contain`），不裁切、不拉伸。点击图片在本页打开大图（Escape 或点击背景关闭，附论文链接），点击标题打开论文首个链接。预览图取自论文本身的公开图：
 
 | 论文 | 来源 | 图 |
 | --- | --- | --- |

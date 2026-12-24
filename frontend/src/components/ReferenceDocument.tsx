@@ -1,8 +1,9 @@
 import { createElement, type CSSProperties, type ReactNode } from 'react'
+import FeedbackReplay from './FeedbackReplay'
 import type { RichNode } from '../reference-types'
 
 const names: Record<string, string> = {
-  class: 'className', for: 'htmlFor', tabindex: 'tabIndex', datetime: 'dateTime', srcset: 'srcSet',
+  playsinline: 'playsInline', class: 'className', for: 'htmlFor', tabindex: 'tabIndex', datetime: 'dateTime', srcset: 'srcSet',
   crossorigin: 'crossOrigin', fetchpriority: 'fetchPriority', 'stroke-width': 'strokeWidth',
   'stroke-linecap': 'strokeLinecap', 'stroke-linejoin': 'strokeLinejoin', 'fill-rule': 'fillRule',
   'clip-rule': 'clipRule', 'stroke-miterlimit': 'strokeMiterlimit', 'stroke-dasharray': 'strokeDasharray',
@@ -20,6 +21,12 @@ function inlineStyle(value: string): CSSProperties {
 /** Render validated page content (see backend/reference.py) as React elements. */
 export function DocumentNode({ node, children }: { node: RichNode; children?: ReactNode }): ReactNode {
   if (node.kind === 'text') return node.text
-  const props = Object.fromEntries(Object.entries(node.attrs).map(([key, value]) => [names[key] ?? key, key === 'style' ? inlineStyle(value) : key === 'download' && value === '' ? true : value]))
+  if (node.attrs['data-replay'] === 'navigation') {
+    return <FeedbackReplay decisions={node.children.map((child, index) => <DocumentNode key={index} node={child} />)} />
+  }
+  const props = Object.fromEntries(Object.entries(node.attrs).map(([key, value]) => {
+    const flag = ['download', 'controls', 'playsinline'].includes(key) && value === ''
+    return [names[key] ?? key, key === 'style' ? inlineStyle(value) : flag ? true : value]
+  }))
   return createElement(node.tag === 'clippath' ? 'clipPath' : node.tag, props, ...node.children.map((child, index) => <DocumentNode key={index} node={child} />), children)
 }

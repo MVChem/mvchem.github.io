@@ -25,6 +25,36 @@ class PortfolioTests(unittest.TestCase):
             self.assertIn('/projects/vertebrae', snapshot.pages)
             self.assertNotIn('/demo', snapshot.pages)
 
+    def test_embodied_projects_and_experiment_assets(self):
+        def elements(node):
+            if node.kind == 'element':
+                yield node
+                for child in node.children:
+                    yield from elements(child)
+
+        ids = {'ego2agent', 'so-arm101', 'supersensing', 'robot-typing'}
+        cards = list(elements(REFERENCE.pages['/projects']))
+        details = list(elements(REFERENCE.pages['/projects/embodied']))
+        anchors = {node.attrs.get('id') for node in details if node.tag == 'section'}
+        self.assertEqual(anchors, ids)
+        links = {node.attrs.get('href') for node in cards if node.tag == 'a'}
+        for name in ids:
+            self.assertIn('/projects/embodied/#' + name, links)
+        card_ids = {node.attrs.get('id') for node in cards if node.tag == 'article'}
+        self.assertTrue(({'medworld-jepa', 'videoaudience', 'vertebrae-study', 'vidfm3d'} | ids) <= card_ids)
+        self.assertEqual(sum(node.tag == 'video' for node in details), 2)
+        replay = next(n for n in details if n.attrs.get('data-replay') == 'navigation')
+        self.assertEqual(len(replay.children), 4)
+        public = Path(__file__).resolve().parents[1] / 'frontend/public'
+        for node in cards + details:
+            for attr in ('src', 'poster'):
+                url = node.attrs.get(attr, '')
+                if url.startswith('/experiments/'):
+                    self.assertTrue((public / url.lstrip('/')).is_file(), url)
+            if node.tag == 'video':
+                self.assertIn('controls', node.attrs)
+                self.assertNotIn('autoplay', node.attrs)
+
     def test_public_endpoints_share_personal_content(self):
         with TestClient(app) as client:
             self.assertEqual(client.get("/api/health").json(), {"status": "ok"})

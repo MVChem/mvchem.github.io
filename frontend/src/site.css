@@ -400,3 +400,39 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Experiments use the same section headings, media frames and links as project cards. */
+.hero__topics a { color: inherit; text-decoration: none; }
+.hero__topics a:hover { text-decoration: underline; }
+.card__figure.frame--cover { padding: 0; }
+#so-arm101 .card__figure img { object-position: right; }
+#ego2agent .card__figure { background: #ebe9e4; }
+#ego2agent .card__figure img { object-fit: contain; }
+#vidfm3d .card__figure img { object-position: center 3%; }
+.experiment-links { margin-top: 18px; }
+.experiment-links + .section { margin-top: 40px; }
+.experiment { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: 34px; }
+.experiment__media, .experiment__text { display: grid; min-width: 0; gap: 16px; color: var(--ink-2); }
+.experiment__media video, .experiment__media img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--frame);
+}
+.experiment__media video { background: #101519; }
+.experiment--paired { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.experiment__panel h3 { font-size: 19px; }
+.experiment__panel p { font-size: 15px; }
+.experiment__panel video, .experiment__panel img { aspect-ratio: 2 / 1; object-fit: contain; background: #101519; }
+.experiment__media figcaption { margin-top: 8px; font-size: 13.5px; color: var(--ink-2); line-height: 1.5; }
+.experiment-back { display: inline-block; margin-top: 40px; font-size: 15px; font-weight: 500; }
+.feedback { border: 1px solid var(--blue-line); border-radius: var(--radius); background: var(--surface); font-size: 15px; }
+.feedback fieldset { margin: 0; padding: 0 16px 8px; border: 0; min-width: 0; }
+.feedback legend { padding: 12px 0 0; font-weight: 600; color: var(--ink); }
+.feedback label { display: inline-flex; align-items: center; min-height: 42px; gap: 7px; margin-right: 16px; cursor: pointer; }
+.feedback input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.feedback__decision { border-radius: 0 0 var(--radius) var(--radius); background: var(--blue-bg); padding: 12px 16px; }
+.feedback__decision strong { display: block; color: var(--blue); }
+@media (max-width: 780px) {
+  .experiment { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .experiment__panel video, .experiment__panel img { aspect-ratio: auto; }
+  .experiment__text { font-size: 15px; gap: 12px; }
+}
