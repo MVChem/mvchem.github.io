@@ -436,7 +436,7 @@ button { font: inherit; }
 }
 
 /* First-person navigation and architectural views. */
-#ego2agent .card__figure img { object-position: 50% 20%; }
+#ego2agent :is(.card__title, .section__title) { text-wrap: balance; }
 .world-copy { margin: 16px 0 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; color: var(--ink-2); }
 .reel { display: grid; grid-template-columns: minmax(0, 2.5fr) minmax(250px, 1fr); gap: 10px 20px; align-items: start; }
 .reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101519; border-radius: var(--radius); }

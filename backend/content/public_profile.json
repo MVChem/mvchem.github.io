@@ -68,16 +68,16 @@
   "research_projects": [
     {
       "id": "ego2agent",
-      "title": "Ego2Agent: Open-World Navigation",
-      "summary": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces.",
+      "title": "Ego2Agent: A Body Sense for Long-Horizon Embodied Agents",
+      "summary": "After several turns, can an agent still point to the door it came through? I study how first-person views, motion commands and contact feedback help it track its position and heading.",
       "preview": {
-        "src": "/experiments/facade.webp",
-        "alt": "The twin towers and rose window of the cathedral across the square",
+        "src": "/experiments/nave.webp",
+        "alt": "A view down the cathedral nave toward the altar, with sunlight from stained glass falling across the aisle.",
         "fit": "cover"
       },
       "links": [
         {
-          "label": "Explore the open world",
+          "label": "View experiments",
           "url": "/projects/embodied/#ego2agent"
         },
         {
@@ -87,7 +87,7 @@
       ],
       "study": {
         "label": "Ego2Agent",
-        "heading": "Ego2Agent · Open-world navigation",
+        "heading": "Ego2Agent · A Body Sense for Long-Horizon Embodied Agents",
         "ongoing": true,
         "text": [
           "I recorded everyday tasks with a head-mounted DJI Osmo Action 5 Pro. From 27 recordings, I selected five sequences and annotated actions alongside their effects, such as trying several switches before the room lights up.",
@@ -115,8 +115,8 @@
           }
         ],
         "world": {
-          "intro": "I connected a furnished home, a cathedral square and a café street in one walkable district. The route crosses several thresholds, so an agent can leave a room, pass a landmark and find its way back from a new viewpoint.",
-          "test": "A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route. The three films show the town from street level, inside the cathedral and from above.",
+          "intro": "An agent can issue a forward command and stay in the same spot if it hits a shelf. I study how vision-language agents use visual landmarks and contact feedback to keep track of how far they actually moved and which way they face.",
+          "test": "I built an open-world test route from a furnished home through a Gothic cathedral and out to a café street. A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route.",
           "films": [
             {
               "name": "Town walk",

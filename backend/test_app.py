@@ -42,6 +42,13 @@ class PortfolioTests(unittest.TestCase):
             self.assertIn('/projects/embodied/#' + name, links)
         card_ids = {node.attrs.get('id') for node in cards if node.tag == 'article'}
         self.assertTrue(({'medworld-jepa', 'videoaudience', 'vertebrae-study', 'vidfm3d'} | ids) <= card_ids)
+        for route in ('/', '/about', '/projects'):
+            ego = next(n for n in elements(REFERENCE.pages[route]) if n.attrs.get('id') == 'ego2agent')
+            self.assertIn('Body Sense', next(n for n in elements(ego) if n.tag == 'h3').model_dump_json())
+            cover = next(n for n in elements(ego) if n.tag == 'img')
+            self.assertEqual(cover.attrs['src'], '/experiments/nave.webp')
+        heading = next(n for n in details if n.attrs.get('id') == 'ego2agent-title')
+        self.assertIn('Body Sense', heading.model_dump_json())
         self.assertEqual(sum(node.tag == 'video' for node in details), 7)
         for title in ('medworld-jepa', 'videoaudience'):
             card = next(n for n in cards if n.attrs.get('id') == title)
