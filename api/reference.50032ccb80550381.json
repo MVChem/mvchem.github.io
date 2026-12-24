@@ -1358,8 +1358,8 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/facade.webp",
-                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "src": "/experiments/nave.webp",
+                            "alt": "A view down the cathedral nave toward the altar, with sunlight from stained glass falling across the aisle.",
                             "width": "1600",
                             "height": "900",
                             "loading": "lazy",
@@ -1427,7 +1427,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Open-World Navigation"
+                                  "text": "Ego2Agent: A Body Sense for Long-Horizon Embodied Agents"
                                 }
                               ]
                             }
@@ -1442,7 +1442,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
+                              "text": "After several turns, can an agent still point to the door it came through? I study how first-person views, motion commands and contact feedback help it track its position and heading."
                             }
                           ]
                         },
@@ -1463,7 +1463,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Explore the open world"
+                                  "text": "View experiments"
                                 }
                               ]
                             },
@@ -5401,8 +5401,8 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/facade.webp",
-                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "src": "/experiments/nave.webp",
+                            "alt": "A view down the cathedral nave toward the altar, with sunlight from stained glass falling across the aisle.",
                             "width": "1600",
                             "height": "900",
                             "loading": "lazy",
@@ -5470,7 +5470,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Open-World Navigation"
+                                  "text": "Ego2Agent: A Body Sense for Long-Horizon Embodied Agents"
                                 }
                               ]
                             }
@@ -5485,7 +5485,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
+                              "text": "After several turns, can an agent still point to the door it came through? I study how first-person views, motion commands and contact feedback help it track its position and heading."
                             }
                           ]
                         },
@@ -5506,7 +5506,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Explore the open world"
+                                  "text": "View experiments"
                                 }
                               ]
                             },
@@ -12637,8 +12637,8 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/facade.webp",
-                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "src": "/experiments/nave.webp",
+                            "alt": "A view down the cathedral nave toward the altar, with sunlight from stained glass falling across the aisle.",
                             "width": "1600",
                             "height": "900",
                             "loading": "lazy",
@@ -12706,7 +12706,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Open-World Navigation"
+                                  "text": "Ego2Agent: A Body Sense for Long-Horizon Embodied Agents"
                                 }
                               ]
                             }
@@ -12721,7 +12721,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
+                              "text": "After several turns, can an agent still point to the door it came through? I study how first-person views, motion commands and contact feedback help it track its position and heading."
                             }
                           ]
                         },
@@ -12742,7 +12742,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Explore the open world"
+                                  "text": "View experiments"
                                 }
                               ]
                             },
@@ -14688,7 +14688,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "Ego2Agent · Open-world navigation"
+                      "text": "Ego2Agent · A Body Sense for Long-Horizon Embodied Agents"
                     }
                   ]
                 }
@@ -14743,7 +14743,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "I connected a furnished home, a cathedral square and a café street in one walkable district. The route crosses several thresholds, so an agent can leave a room, pass a landmark and find its way back from a new viewpoint."
+                      "text": "An agent can issue a forward command and stay in the same spot if it hits a shelf. I study how vision-language agents use visual landmarks and contact feedback to keep track of how far they actually moved and which way they face."
                     }
                   ]
                 },
@@ -14754,7 +14754,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route. The three films show the town from street level, inside the cathedral and from above."
+                      "text": "I built an open-world test route from a furnished home through a Gothic cathedral and out to a café street. A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route."
                     }
                   ]
                 }
