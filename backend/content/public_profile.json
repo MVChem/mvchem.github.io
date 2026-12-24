@@ -7,7 +7,7 @@
   "github": "https://github.com/MVChem",
   "openreview": "https://openreview.net/profile?id=~Hongkang_Chu2",
   "interests": "Embodied AI; multimodal agents; video understanding; synthetic media forensics; MRI and MRSI",
-  "intro": "I study how agents decide what to do next. I use first-person video to study navigation and train robot arms to grasp objects and type on a keyboard. I also work on medical imaging and synthetic media detection.",
+  "intro": "I study how agents use what they see to decide what to do next. I work with first-person video, build virtual towns for navigation, and teach robot arms to grasp objects and type. I also work on medical imaging and synthetic media detection.",
   "education": [
     {"institution": "University of the Chinese Academy of Sciences", "degree": "Master's student, Computer Science", "dates": "2025–present", "details": "Expected graduation: 2028."},
     {"institution": "Shanghai Ocean University", "degree": "Bachelor's degree, Computer Science and Technology", "dates": "2021–2025", "details": "Undergraduate research in protein language models."}
@@ -21,7 +21,7 @@
       "dates": "2025–present",
       "description": "Research in MRI, MRSI, and deuterium metabolic imaging.",
       "bullets": [
-        "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information; first-author ISMRM 2026 Power Pitch Oral.",
+        "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information. The abstract was accepted at ISMRM 2026.",
         "Co-authored work on physics-embedded CycleGAN reconstruction for short-readout deuterium metabolic imaging, published in Magnetic Resonance Letters.",
         "Co-authored a phase model-driven deep learning study for NMR phase correction, published in The Journal of Physical Chemistry Letters."
       ],
@@ -60,7 +60,7 @@
       "dates": "2021–2025",
       "description": "Protein language models for druggable protein classification.",
       "bullets": [
-        "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos; first-author IJMS publication in 2024."
+        "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos. The study appeared in IJMS in 2024."
       ],
       "work_ids": ["ijms-druggable-proteins"]
     }
@@ -68,53 +68,132 @@
   "research_projects": [
     {
       "id": "ego2agent",
-      "title": "Ego2Agent: Learning from First-Person Video",
-      "summary": "How does an agent know when it’s stuck? I use first-person recordings and a virtual apartment to study how motion and contact feedback affect the next step.",
-      "preview": {"src": "/experiments/apartment.jpg", "alt": "Overhead view of the apartment used for the navigation task", "fit": "cover"},
-      "links": [{"label": "Compare four decisions", "url": "/projects/embodied/#ego2agent"}],
+      "title": "Ego2Agent: Open-World Navigation",
+      "summary": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces.",
+      "preview": {
+        "src": "/experiments/facade.webp",
+        "alt": "The twin towers and rose window of the cathedral across the square",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Explore the open world",
+          "url": "/projects/embodied/#ego2agent"
+        },
+        {
+          "label": "Cathedral model",
+          "url": "/projects/embodied/#cathedral"
+        }
+      ],
       "study": {
         "label": "Ego2Agent",
-        "heading": "What happens when a step fails?",
+        "heading": "Ego2Agent · Open-world navigation",
         "ongoing": true,
         "text": [
           "I recorded everyday tasks with a head-mounted DJI Osmo Action 5 Pro. From 27 recordings, I selected five sequences and annotated actions alongside their effects, such as trying several switches before the room lights up.",
-          "In a Godot apartment, I asked a vision-language agent to reach the desk in the study. Its last forward command produced a collision and zero displacement. I replayed the same frame with four combinations of feedback."
+          "In a separate Godot apartment experiment, a vision-language agent tried to reach the study desk. Its last forward command produced a collision and zero displacement. I replayed the same frame with four combinations of feedback."
         ],
         "image": "/experiments/blocked.jpg",
         "alt": "The agent’s view at the blocked step, facing the edge of a shelf",
         "caption": "The same camera frame was used in all four replays.",
         "feedback": [
-          {"action": "Walk forward", "reason": "The agent assumed the study doorway was straight ahead."},
-          {"action": "Switch to the overhead view", "reason": "With zero displacement reported, the agent asked to see the apartment layout."},
-          {"action": "Switch to the overhead view", "reason": "Contact alone also prompted the agent to look for the doorway from above."},
-          {"action": "Walk forward", "reason": "The agent identified the shelf as an obstacle, then repeated the blocked command."}
-        ]
+          {
+            "action": "Walk forward",
+            "reason": "The agent assumed the study doorway was straight ahead."
+          },
+          {
+            "action": "Switch to the overhead view",
+            "reason": "With zero displacement reported, the agent asked to see the apartment layout."
+          },
+          {
+            "action": "Switch to the overhead view",
+            "reason": "Contact alone also prompted the agent to look for the doorway from above."
+          },
+          {
+            "action": "Walk forward",
+            "reason": "The agent identified the shelf as an obstacle, then repeated the blocked command."
+          }
+        ],
+        "world": {
+          "intro": "I connected a furnished home, a cathedral square and a café street in one walkable district. The route crosses several thresholds, so an agent can leave a room, pass a landmark and find its way back from a new viewpoint.",
+          "test": "A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route. The three films show the town from street level, inside the cathedral and from above.",
+          "films": [
+            {
+              "name": "Town walk",
+              "file": "quarter",
+              "duration": "45 s",
+              "caption": "Walk from the house through the square, enter the cathedral and continue through the stone gateway to the café street."
+            },
+            {
+              "name": "Inside the cathedral",
+              "file": "cathedral",
+              "duration": "26 s",
+              "caption": "Approach the west portals, cross the nave and turn toward a candlelit side chapel."
+            },
+            {
+              "name": "Aerial view",
+              "file": "aerial",
+              "duration": "10 s",
+              "caption": "See how the cathedral, houses and boulevard fit together in the larger city."
+            }
+          ],
+          "model": "I modeled the twin-tower façade, recessed portals and vaulted nave in Blender, then brought the church into Unreal Engine 5 and Godot. The rose window, organ and shafts of colored light give the same space distinct landmarks from opposite directions.",
+          "views": [
+            {
+              "file": "facade",
+              "label": "West façade",
+              "description": "Twin towers and the rose window above the three portals"
+            },
+            {
+              "file": "nave",
+              "label": "Nave and sanctuary",
+              "description": "Sunlight crossing the nave toward the altar"
+            },
+            {
+              "file": "rose",
+              "label": "Looking back",
+              "description": "The organ and rose window seen from inside the nave"
+            }
+          ]
+        }
       }
     },
     {
       "id": "so-arm101",
       "title": "SO-ARM101: Learning to Grasp a Carton",
       "summary": "I fine-tuned the π0.5 action expert on 12 demonstrations. After camera-guided alignment, the arm lifted a carton and held it for 1.1 seconds in a recorded trial.",
-      "preview": {"src": "/experiments/so-arm101.jpg", "alt": "The wrist and workspace cameras show the SO-ARM101 holding a carton", "fit": "cover"},
-      "links": [{"label": "View the grasp and simulation", "url": "/projects/embodied/#so-arm101"}],
+      "preview": {
+        "src": "/experiments/so-arm101.jpg",
+        "alt": "The wrist and workspace cameras show the SO-ARM101 holding a carton",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Watch the real grasp and simulation",
+          "url": "/projects/embodied/#so-arm101"
+        }
+      ],
       "study": {
         "label": "SO-ARM101",
-        "heading": "From a demonstration to a grasp",
+        "heading": "SO-ARM101 · Grasping on hardware and in simulation",
         "text": [
           "I aligned two camera streams with joint commands from 12 demonstrations (4,929 frames), then fine-tuned the π0.5 action expert with LeRobot.",
           "On 48 windows from two held-out trajectories, mean absolute error for the next second of joint commands fell from 5.08% to 0.71% of calibrated joint travel.",
-          "On the physical arm, a camera guided the gripper to the rim. The policy then closed the gripper and lifted the carton. Two cameras confirmed a 1.1-second hold in one trial."
+          "A camera guided the gripper to the rim. The policy then issued 199 commands to grasp and lift the carton. Both cameras confirmed a 1.1-second hold in one trial. A controller lowered the carton and released it."
         ],
-        "image": "/experiments/so-arm101.jpg",
-        "alt": "Two simultaneous views of the physical arm grasping the carton",
-        "caption": "The physical trial, seen from the wrist and the workbench.",
         "video": "/experiments/grasp.mp4",
         "poster": "/experiments/grasp.jpg",
         "videoCaption": "MuJoCo simulation of a separate cube-lifting task.",
         "simulation": [
           "A pretrained policy moves the arm toward a 3 cm cube. Inverse kinematics aligns the gripper for the final approach. I count a lift when both jaws maintain contact for nine control frames and the cube rises at least 4 cm.",
           "The arm lifted the cube from three starting positions. Peak lifts were 7.2, 7.2 and 7.5 cm."
-        ]
+        ],
+        "hardware": {
+          "name": "SO-ARM101",
+          "video": "/experiments/pickup.mp4",
+          "poster": "/experiments/so-arm101.jpg",
+          "caption": "Physical pickup, 29 s. The wrist and workbench cameras show the grasp, hold and return."
+        }
       }
     },
     {
@@ -142,20 +221,38 @@
       "id": "robot-typing",
       "title": "Robot Typing and Error Recovery",
       "summary": "I measured 11 keys on a physical keyboard and recreated their travel in MuJoCo. A fine-tuned model chose the next key and completed five simulated commands, including three that started with a typo.",
-      "preview": {"src": "/experiments/typing.jpg", "alt": "Bench and wrist views of a simulated SO-101 typing on a keyboard", "fit": "cover"},
-      "links": [{"label": "Watch the typing replay", "url": "/projects/embodied/#robot-typing"}],
+      "preview": {
+        "src": "/experiments/typing.jpg",
+        "alt": "Bench and wrist views of a simulated SO-101 typing on a keyboard",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Watch both typing trials",
+          "url": "/projects/embodied/#robot-typing"
+        }
+      ],
       "study": {
         "label": "Robot typing",
         "name": "SO-101 · MuJoCo",
         "heading": "When should a robot press Delete?",
         "text": [
           "I calibrated 11 key positions and stroke depths on a physical keyboard. The SO-101 typed and ran “echo hello world” on the computer. I used those measurements to simulate the finger pressing spring-loaded keys in MuJoCo.",
-          "Qwen3.5-9B chooses the next key from the target command and the text already typed. A separate controller moves the arm. After LoRA fine-tuning on 1,430 examples, next-key accuracy rose from 82.5% to 99.4% across 354 validation decisions.",
-          "Both models completed two commands from an empty terminal. Only the fine-tuned model corrected the three commands that began with a typo."
+          "The arm used calibrated movements on the physical keyboard. I tested the language model’s next-key decisions in simulation."
         ],
         "video": "/experiments/typing.mp4",
         "poster": "/experiments/typing.jpg",
-        "videoCaption": "MuJoCo replay of the clean command. The terminal updates when the simulated finger depresses a key."
+        "videoCaption": "MuJoCo replay of the clean command. The terminal updates when the simulated finger depresses a key.",
+        "hardware": {
+          "name": "SO-101",
+          "video": "/experiments/keyboard-hardware.mp4",
+          "poster": "/experiments/keyboard-hardware.jpg",
+          "caption": "Physical keyboard, 4× speed. The wrist camera shows the key presses near the end of the command."
+        },
+        "simulation": [
+          "Qwen3.5-9B chooses the next key from the target command and the text already typed. A separate controller moves the arm. After LoRA fine-tuning on 1,430 examples, next-key accuracy rose from 82.5% to 99.4% across 354 validation decisions.",
+          "Both models completed two commands from an empty terminal. Only the fine-tuned model corrected the three commands that began with a typo."
+        ]
       }
     },
     {
@@ -170,14 +267,14 @@
       "title": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
       "summary": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval.",
       "preview": {"src": "/figures/medworld-jepa-fig2.webp", "width": 1651, "height": 560},
-      "links": [{"label": "PDF on GitHub", "url": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"}]
+      "links": []
     },
     {
       "id": "videoaudience",
       "title": "VideoAudience: Learning to Understand Videos from Their Audiences",
       "summary": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments.",
       "preview": {"src": "/figures/videoaudience-fig1.webp"},
-      "links": [{"label": "PDF on GitHub", "url": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"}]
+      "links": []
     }
   ],
   "papers": [
@@ -191,7 +288,7 @@
       "role": "First Author",
       "year": "2027",
       "summary": "MedCaseAgent turns multimodal clinical evidence and unstructured notes into rare disease case reports through patient-level data mining, literature retrieval, and iterative tool-assisted reasoning. The work introduces MedCase-150K and MedCase-Bench, alongside a Qwen3.5-9B model post-trained for case-report generation.",
-      "links": [{"label": "arXiv", "url": "https://arxiv.org/abs/2610.32258"}, {"label": "PDF", "url": "https://arxiv.org/pdf/2610.32258"}],
+      "links": [{"label": "OpenReview", "url": "https://openreview.net/forum?id=cfmMp2xvbk"}, {"label": "arXiv", "url": "https://arxiv.org/abs/2610.32258"}, {"label": "PDF", "url": "https://arxiv.org/pdf/2610.32258"}],
       "preview": {"src": "/papers/medcaseagent.webp"}
     },
     {
@@ -217,7 +314,7 @@
       "role": "Co-first Author",
       "year": "2026",
       "summary": "DL-WA-CSI trains a reconstruction network on the weighted-average acquisition model. It uses anatomical MRI and spectral priors to improve the spatial fidelity of deuterium metabolic imaging within a fixed scan time.",
-      "links": [{"label": "PDF on GitHub", "url": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"}],
+      "links": [{"label": "PDF", "url": "/manuscripts/acquisition-matched-dmi-mrm.pdf"}],
       "preview": {"src": "/papers/acquisition-matched-dmi-mrm-fig2.webp"}
     },
     {
@@ -265,10 +362,11 @@
       "authors": ["Hongkang Chu", "Gang Chen", "Xinjie Liu", "Hong Shi", "Chaoyang Liu", "Maili Liu", "Xin Zhou", "Elton Montrazi", "Lucio Frydman", "Qingjia Bao"],
       "venue": "ISMRM 2026",
       "citation": "ISMRM 2026, Cape Town, South Africa; 11 May 2026",
-      "status": "Power Pitch Oral",
+      "status": "Accepted",
       "role": "First Author",
+      "show_role": false,
       "year": "2026",
-      "summary": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps. This first-author work was selected for the ISMRM 2026 Power Pitch Oral session on AI Methods.",
+      "summary": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps.",
       "links": [{"label": "Abstract", "url": "https://echo.ismrm.org/abstracts/view/10bb0030-3870-418c-9ecf-a19a838645a1"}, {"label": "Conference Program", "url": "https://echo.ismrm.org/program/ISMRM2026/at-a-glance/session/616"}],
       "preview": {"src": "/papers/ismrm-2026.webp"}
     },
@@ -280,6 +378,7 @@
       "citation": "International Journal of Molecular Sciences, 25(8): 4507, 2024",
       "status": "Accepted",
       "role": "First Author",
+      "show_role": false,
       "year": "2024",
       "summary": "This study compares PSSM features and pretrained protein language models for druggable protein classification. It evaluates ESM-2 embeddings and an adapted GPT-2 classifier, with additional validation using Pharos.",
       "links": [{"label": "DOI", "url": "https://doi.org/10.3390/ijms25084507"}, {"label": "Full Text", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11049818/"}, {"label": "UMAP Figure 5", "url": "/papers/ijms-druggable-proteins-umap.webp"}],

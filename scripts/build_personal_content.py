@@ -79,7 +79,7 @@ AREA_OF = {
     'ijms-druggable-proteins': 'protein',
 }
 STATUS_TONE = {'Published': 'done', 'Published Online': 'done', 'Accepted': 'done', 'Under Review': 'review',
-               'Submitted': 'review', 'Preprint': 'preprint', 'Power Pitch Oral': 'highlight'}
+               'Submitted': 'review', 'Preprint': 'preprint'}
 TOPIC_TONES = ['blue', 'violet', 'pink', 'green']
 VERTEBRAE = {
     'id': 'vertebrae-study', 'title': 'Vertebrae Study',
@@ -167,7 +167,7 @@ def figure(data: dict, title: str, cls: str, *, url: str = '', zoom_link: str = 
 def publication(paper: dict, prefix: str = '', summary: bool = False) -> dict:
     url = paper['links'][0]['url']
     venue = [el('span', paper['citation'], cls='pub__venue-name'), status(paper)]
-    if paper['role'] in ('First Author', 'Co-first Author'):
+    if paper.get('show_role', True) and paper['role'] in ('First Author', 'Co-first Author'):
         venue.append(el('span', paper['role'].replace(' Author', ' author'), cls='role'))
     body = [el('h3', external(paper['title'], url), cls='pub__title'), authors(paper),
             el('p', *venue, cls='pub__venue'), links(paper)]
@@ -191,12 +191,13 @@ def card(item: dict, meta: str = '', badge: dict | None = None) -> dict:
             el('h3', title_link, cls='card__title'),
             el('p', item['summary'], cls='card__text'),
             *([el('p', meta, cls='card__meta')] if meta else []),
-            links(item), cls='card__body'),
+            *([links(item)] if item.get('links') else []), cls='card__body'),
         cls='card', id=item['id'])
 
 
 def paper_card(paper: dict) -> dict:
-    return card(paper, paper['venue'] + ' · ' + paper['role'], status(paper))
+    meta = paper['venue'] + (' · ' + paper['role'] if paper.get('show_role', True) else '')
+    return card(paper, meta, status(paper))
 
 
 def section(title: str, id: str, *children: dict, more: tuple[str, str] | None = None) -> dict:
@@ -212,43 +213,74 @@ def page(title: str, intro: str, *children: dict, kind: str) -> dict:
                          cls='page-head'), *children, id='main', cls='page page--' + kind)
 
 
+def clip(src: str, poster: str, label: str, **data: str) -> dict:
+    width, height = media_size(poster)
+    return el('video', el('a', 'Open video', href=src), src=src, poster=poster,
+              width=str(width), height=str(height), preload='none', controls='', playsinline='',
+              aria_label=label, **data)
+
+
+def world_study(world: dict) -> tuple[dict, ...]:
+    movies = [clip('/experiments/' + film['file'] + '.mp4', '/experiments/' + film['file'] + '.jpg',
+                   film['name'], data_duration=film['duration'], data_caption=film['caption'])
+              for film in world['films']]
+    reel = el('div', *movies, data_scene_reel='town')
+    views = []
+    for photo in world['views']:
+        img = {'src': '/experiments/' + photo['file'] + '.webp', 'alt': photo['description'], 'fit': 'cover'}
+        views.append(el('figure', figure(img, photo['description'], 'model-view'),
+                        el('figcaption', photo['label'])))
+    return (el('div', el('p', world['intro']), el('p', world['test']), cls='world-copy'),
+            reel,
+            el('div', el('h3', 'Modeling the Gothic cathedral'), el('p', world['model']),
+               el('div', *views, cls='world-gallery'), id='cathedral', cls='world-gallery-block'),
+            el('p', 'Rendered in Unreal Engine 5. The street adapts the ',
+               external('Amazon Lumberyard Bistro', 'https://developer.nvidia.com/orca/amazon-lumberyard-bistro'),
+               ' (NVIDIA ORCA, 2017, ', external('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'),
+               ') with new street connections, materials and lighting. Additional assets from ',
+               external('Poly Haven', 'https://polyhaven.com/'), ' (CC0).', cls='world-credits'))
+
+
 def experiment(item: dict) -> dict:
     study = item['study']
-    media, copy_nodes = [], [el('p', text) for text in study['text']]
-    if 'image' in study:
-        width, height = media_size(study['image'])
-        media.append(el('figure', el('img', src=study['image'], alt=study['alt'], width=str(width),
-                                     height=str(height), loading='lazy'),
-                        el('figcaption', study['caption'])))
-    if 'video' in study:
-        width, height = image_size(study['poster'])
-        media.append(el('figure', el('video', el('a', 'Open simulation video', href=study['video']),
-                                     src=study['video'], poster=study['poster'], width=str(width), height=str(height),
-                                     preload='none', controls='', playsinline='', aria_label=study['label'] + ' simulation'),
-                        el('figcaption', study['videoCaption'])))
+    copy_nodes = [el('p', text) for text in study['text']]
+    if 'hardware' in study:
+        def panel(label: str, recording: dict, paragraphs: list[dict]) -> dict:
+            media = el('figure', clip(recording['video'], recording['poster'], label),
+                       el('figcaption', recording['caption']))
+            return el('div', el('h3', label), media, *paragraphs, cls='experiment__media experiment__panel')
+        hand = study['hardware']
+        simulation = dict(video=study['video'], poster=study['poster'], caption=study['videoCaption'])
+        return section(study['heading'], item['id'], el('div',
+                       panel(hand['name'] + ' · Hardware', hand, copy_nodes),
+                       panel('MuJoCo · Simulation', simulation, [el('p', text) for text in study['simulation']]),
+                       cls='experiment experiment--paired'))
+    width, height = media_size(study['image'])
+    media = el('figure', el('img', src=study['image'], alt=study['alt'], width=str(width),
+                            height=str(height), loading='lazy'), el('figcaption', study['caption']))
     if 'feedback' in study:
         # Indexed by the two feedback switches: odometry + 2 * contact.
         copy_nodes.append(el('div', *(el('p', el('strong', row['action']), el('span', row['reason']))
                              for row in study['feedback']), data_replay='navigation'))
-    if 'simulation' in study:
-        def panel(label: str, figure: dict, paragraphs: list[dict]) -> dict:
-            return el('div', el('h3', label), figure, *paragraphs, cls='experiment__media experiment__panel')
-        return section(study['heading'], item['id'], el('div',
-                       panel('SO-ARM101 · Hardware', media[0], copy_nodes),
-                       panel('MuJoCo · Simulation', media[1], [el('p', text) for text in study['simulation']]),
-                       cls='experiment experiment--paired'))
     labels = [el('span', study.get('name', study['label']), cls='tag tag--green')]
     if study.get('ongoing'):
         labels.append(el('span', 'In progress', cls='status status--preprint'))
-    copy_nodes.insert(0, el('div', *labels, cls='card__tags'))
-    return section(study['heading'], item['id'],
-                   el('div', el('div', *media, cls='experiment__media'),
+    prefix = []
+    if 'world' in study:
+        prefix.extend([el('div', *labels, cls='card__tags'), *world_study(study['world']),
+                       el('h3', 'What happens when a step fails?', id='motion-feedback', cls='experiment-subhead')])
+    else:
+        copy_nodes.insert(0, el('div', *labels, cls='card__tags'))
+    return section(study['heading'], item['id'], *prefix,
+                   el('div', el('div', media, cls='experiment__media'),
                       el('div', *copy_nodes, cls='experiment__text'), cls='experiment'))
 
 
 def embodied_page(studies: list[dict]) -> dict:
     shortcuts = [el('a', item['study']['label'], href='#' + item['id'], cls='chip') for item in studies]
-    return page('Embodied AI', 'Experiments in first-person navigation and robot manipulation.',
+    shortcuts.insert(1, el('a', 'Cathedral', href='#cathedral', cls='chip'))
+    shortcuts.insert(2, el('a', 'Motion feedback', href='#motion-feedback', cls='chip'))
+    return page('Embodied AI', 'First-person navigation, spatial memory and robot manipulation.',
                 el('div', *shortcuts, cls='chips experiment-links', aria_label='Experiments'),
                 *(experiment(item) for item in studies),
                 el('a', '← All projects', href='/projects/#embodied-ai', cls='experiment-back'),
@@ -347,13 +379,13 @@ def site(data: dict) -> dict:
     news_records = [
         ('2026-12', 'Dec 2026', work_link(papers['medcaseagent']), ' and ', work_link(papers['trace']),
          ' were accepted to ', el('strong', 'ICLR 2027'), '.'),
-        ('2026-10-23', 'Oct 2026', external('My first-author paper MedCaseAgent is now available on arXiv.', papers['medcaseagent']['links'][0]['url'])),
+        ('2026-10-23', 'Oct 2026', external('My first-author paper MedCaseAgent is now available on arXiv.', next(link['url'] for link in papers['medcaseagent']['links'] if link['label'] == 'arXiv'))),
         ('2026-09-22', 'Sep 2026', external('TRACE is available on arXiv.', papers['trace']['links'][1]['url'])),
         ('2026', '2026', external('ClueAegis was accepted to Findings of EMNLP 2026.', papers['clueaegis']['links'][0]['url'])),
-        ('2026-05-11', 'May 2026', external('Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral.', papers['ismrm-2026']['links'][0]['url'])),
+        ('2026-05-11', 'May 2026', external('Our work on weighted-average CSI was accepted at ISMRM 2026.', papers['ismrm-2026']['links'][0]['url'])),
         ('2026-04-06', 'Apr 2026', external('Our physics-embedded CycleGAN study is published online in Magnetic Resonance Letters.', papers['mrl-cyclegan']['links'][0]['url'])),
         ('2026-01-29', 'Jan 2026', external('Our NMR phase correction study is published in The Journal of Physical Chemistry Letters.', papers['jpcl-phase-correction']['links'][0]['url'])),
-        ('2024-04-19', 'Apr 2024', external('My first-author work on druggable proteins was published in IJMS.', papers['ijms-druggable-proteins']['links'][0]['url'])),
+        ('2024-04-19', 'Apr 2024', external('Our study of druggable proteins was published in IJMS.', papers['ijms-druggable-proteins']['links'][0]['url'])),
     ]
     news = el('ol', *(el('li', el('time', label, datetime=date, cls='news__date'),
                              el('p', *content, cls='news__text'), cls='news__item')

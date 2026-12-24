@@ -444,7 +444,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "I study how agents decide what to do next. I use first-person video to study navigation and train robot arms to grasp objects and type on a keyboard. I also work on medical imaging and synthetic media detection."
+                      "text": "I study how agents use what they see to decide what to do next. I work with first-person video, build virtual towns for navigation, and teach robot arms to grasp objects and type. I also work on medical imaging and synthetic media detection."
                     }
                   ]
                 },
@@ -1096,7 +1096,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral."
+                              "text": "Our work on weighted-average CSI was accepted at ISMRM 2026."
                             }
                           ]
                         }
@@ -1237,7 +1237,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "My first-author work on druggable proteins was published in IJMS."
+                              "text": "Our study of druggable proteins was published in IJMS."
                             }
                           ]
                         }
@@ -1358,10 +1358,10 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/apartment.jpg",
-                            "alt": "Overhead view of the apartment used for the navigation task",
-                            "width": "768",
-                            "height": "480",
+                            "src": "/experiments/facade.webp",
+                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "width": "1600",
+                            "height": "900",
                             "loading": "lazy",
                             "decoding": "async"
                           },
@@ -1427,7 +1427,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Learning from First-Person Video"
+                                  "text": "Ego2Agent: Open-World Navigation"
                                 }
                               ]
                             }
@@ -1442,7 +1442,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "How does an agent know when it’s stuck? I use first-person recordings and a virtual apartment to study how motion and contact feedback affect the next step."
+                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
                             }
                           ]
                         },
@@ -1463,7 +1463,21 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Compare four decisions"
+                                  "text": "Explore the open world"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/projects/embodied/#cathedral",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Cathedral model"
                                 }
                               ]
                             }
@@ -1587,7 +1601,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "View the grasp and simulation"
+                                  "text": "Watch the real grasp and simulation"
                                 }
                               ]
                             }
@@ -1613,8 +1627,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -1669,19 +1682,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -1695,31 +1697,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -1743,8 +1720,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -1799,19 +1775,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -1825,31 +1790,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -1965,7 +1905,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -2001,7 +1941,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -2139,6 +2079,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -2418,7 +2374,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -2454,7 +2410,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -2628,7 +2584,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -2636,7 +2592,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -3590,25 +3546,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -3785,19 +3728,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -4557,7 +4487,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "I study how agents decide what to do next. I use first-person video to study navigation and train robot arms to grasp objects and type on a keyboard. I also work on medical imaging and synthetic media detection."
+                      "text": "I study how agents use what they see to decide what to do next. I work with first-person video, build virtual towns for navigation, and teach robot arms to grasp objects and type. I also work on medical imaging and synthetic media detection."
                     }
                   ]
                 },
@@ -5209,7 +5139,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Our weighted-average CSI work was selected for an ISMRM 2026 Power Pitch Oral."
+                              "text": "Our work on weighted-average CSI was accepted at ISMRM 2026."
                             }
                           ]
                         }
@@ -5350,7 +5280,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "My first-author work on druggable proteins was published in IJMS."
+                              "text": "Our study of druggable proteins was published in IJMS."
                             }
                           ]
                         }
@@ -5471,10 +5401,10 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/apartment.jpg",
-                            "alt": "Overhead view of the apartment used for the navigation task",
-                            "width": "768",
-                            "height": "480",
+                            "src": "/experiments/facade.webp",
+                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "width": "1600",
+                            "height": "900",
                             "loading": "lazy",
                             "decoding": "async"
                           },
@@ -5540,7 +5470,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Learning from First-Person Video"
+                                  "text": "Ego2Agent: Open-World Navigation"
                                 }
                               ]
                             }
@@ -5555,7 +5485,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "How does an agent know when it’s stuck? I use first-person recordings and a virtual apartment to study how motion and contact feedback affect the next step."
+                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
                             }
                           ]
                         },
@@ -5576,7 +5506,21 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Compare four decisions"
+                                  "text": "Explore the open world"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/projects/embodied/#cathedral",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Cathedral model"
                                 }
                               ]
                             }
@@ -5700,7 +5644,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "View the grasp and simulation"
+                                  "text": "Watch the real grasp and simulation"
                                 }
                               ]
                             }
@@ -5726,8 +5670,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -5782,19 +5725,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -5808,31 +5740,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -5856,8 +5763,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -5912,19 +5818,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -5938,31 +5833,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -6078,7 +5948,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -6114,7 +5984,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -6252,6 +6122,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -6531,7 +6417,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -6567,7 +6453,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -6741,7 +6627,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -6749,7 +6635,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -7703,25 +7589,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -7898,19 +7771,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -9590,7 +9450,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information; first-author ISMRM 2026 Power Pitch Oral."
+                              "text": "Co-developed prior-informed deep learning reconstruction for weighted-average CSI, combining anatomical and spectral information. The abstract was accepted at ISMRM 2026."
                             }
                           ]
                         },
@@ -10077,7 +9937,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos; first-author IJMS publication in 2024."
+                              "text": "Implemented ESM-2 embedding classifiers and an adapted GPT-2 sequence classifier, with additional evaluation on Pharos. The study appeared in IJMS in 2024."
                             }
                           ]
                         }
@@ -10396,7 +10256,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -10432,7 +10292,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -10570,6 +10430,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -10954,7 +10830,7 @@
                         "data-zoom": "",
                         "data-caption": "Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
                         "aria-label": "Enlarge figure: Acquisition-matched deep learning reconstruction for weighted-average deuterium metabolic imaging",
-                        "data-link": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf"
+                        "data-link": "/manuscripts/acquisition-matched-dmi-mrm.pdf"
                       },
                       "children": [
                         {
@@ -10990,7 +10866,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -11164,7 +11040,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://github.com/MVChem/mvchem.github.io/blob/gh-pages/manuscripts/acquisition-matched-dmi-mrm.pdf",
+                                "href": "/manuscripts/acquisition-matched-dmi-mrm.pdf",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer",
                                 "class": "chip"
@@ -11172,7 +11048,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "PDF on GitHub"
+                                  "text": "PDF"
                                 }
                               ]
                             }
@@ -12250,25 +12126,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -12340,7 +12203,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps. This first-author work was selected for the ISMRM 2026 Power Pitch Oral session on AI Methods."
+                                  "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps."
                                 }
                               ]
                             }
@@ -12519,19 +12382,6 @@
                                 {
                                   "kind": "text",
                                   "text": "Accepted"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "element",
-                              "tag": "span",
-                              "attrs": {
-                                "class": "role"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "First author"
                                 }
                               ]
                             }
@@ -12787,10 +12637,10 @@
                           "kind": "element",
                           "tag": "img",
                           "attrs": {
-                            "src": "/experiments/apartment.jpg",
-                            "alt": "Overhead view of the apartment used for the navigation task",
-                            "width": "768",
-                            "height": "480",
+                            "src": "/experiments/facade.webp",
+                            "alt": "The twin towers and rose window of the cathedral across the square",
+                            "width": "1600",
+                            "height": "900",
                             "loading": "lazy",
                             "decoding": "async"
                           },
@@ -12856,7 +12706,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Ego2Agent: Learning from First-Person Video"
+                                  "text": "Ego2Agent: Open-World Navigation"
                                 }
                               ]
                             }
@@ -12871,7 +12721,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "How does an agent know when it’s stuck? I use first-person recordings and a virtual apartment to study how motion and contact feedback affect the next step."
+                              "text": "From a house to a Gothic cathedral and a café street, I built a continuous route for studying how agents use visual landmarks and motion feedback across indoor and outdoor spaces."
                             }
                           ]
                         },
@@ -12892,7 +12742,21 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Compare four decisions"
+                                  "text": "Explore the open world"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/projects/embodied/#cathedral",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Cathedral model"
                                 }
                               ]
                             }
@@ -13016,7 +12880,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "View the grasp and simulation"
+                                  "text": "Watch the real grasp and simulation"
                                 }
                               ]
                             }
@@ -13277,7 +13141,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Watch the typing replay"
+                                  "text": "Watch both typing trials"
                                 }
                               ]
                             }
@@ -13492,8 +13356,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "data-link": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                       },
                       "children": [
                         {
@@ -13548,19 +13411,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
                             }
                           ]
                         },
@@ -13574,31 +13426,6 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/cvpr_project/blob/1068731f0f09e8349af31d2bf5401b551f09e456/main.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -13622,8 +13449,7 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "data-link": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
                       },
                       "children": [
                         {
@@ -13678,19 +13504,8 @@
                           },
                           "children": [
                             {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
-                                }
-                              ]
+                              "kind": "text",
+                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
                             }
                           ]
                         },
@@ -13704,31 +13519,6 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "div",
-                          "attrs": {
-                            "class": "chips"
-                          },
-                          "children": [
-                            {
-                              "kind": "element",
-                              "tag": "a",
-                              "attrs": {
-                                "href": "https://github.com/MVChem/27cvpr/blob/3f27fba831fcc27732f12b6600d937f0e6ca6bc8/main_video.pdf",
-                                "target": "_blank",
-                                "rel": "noopener noreferrer",
-                                "class": "chip"
-                              },
-                              "children": [
-                                {
-                                  "kind": "text",
-                                  "text": "PDF on GitHub"
-                                }
-                              ]
                             }
                           ]
                         }
@@ -14026,7 +13816,7 @@
                         "data-zoom": "",
                         "data-caption": "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
                         "aria-label": "Enlarge figure: MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports",
-                        "data-link": "https://arxiv.org/abs/2610.32258"
+                        "data-link": "https://openreview.net/forum?id=cfmMp2xvbk"
                       },
                       "children": [
                         {
@@ -14097,7 +13887,7 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "https://arxiv.org/abs/2610.32258",
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
                                 "target": "_blank",
                                 "rel": "noopener noreferrer"
                               },
@@ -14143,6 +13933,22 @@
                             "class": "chips"
                           },
                           "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://openreview.net/forum?id=cfmMp2xvbk",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "OpenReview"
+                                }
+                              ]
+                            },
                             {
                               "kind": "element",
                               "tag": "a",
@@ -14607,12 +14413,12 @@
                               "kind": "element",
                               "tag": "span",
                               "attrs": {
-                                "class": "status status--highlight"
+                                "class": "status status--done"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Power Pitch Oral"
+                                  "text": "Accepted"
                                 }
                               ]
                             }
@@ -14651,7 +14457,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps. This first-author work was selected for the ISMRM 2026 Power Pitch Oral session on AI Methods."
+                              "text": "Weighted-average CSI acquisition is combined with deep learning that uses anatomical and spectral priors to reconstruct deuterium metabolite maps."
                             }
                           ]
                         },
@@ -14664,7 +14470,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "ISMRM 2026 · First Author"
+                              "text": "ISMRM 2026"
                             }
                           ]
                         },
@@ -14756,7 +14562,7 @@
               "children": [
                 {
                   "kind": "text",
-                  "text": "Experiments in first-person navigation and robot manipulation."
+                  "text": "First-person navigation, spatial memory and robot manipulation."
                 }
               ]
             }
@@ -14781,6 +14587,34 @@
                 {
                   "kind": "text",
                   "text": "Ego2Agent"
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "a",
+              "attrs": {
+                "href": "#cathedral",
+                "class": "chip"
+              },
+              "children": [
+                {
+                  "kind": "text",
+                  "text": "Cathedral"
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "a",
+              "attrs": {
+                "href": "#motion-feedback",
+                "class": "chip"
+              },
+              "children": [
+                {
+                  "kind": "text",
+                  "text": "Motion feedback"
                 }
               ]
             },
@@ -14854,9 +14688,434 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "What happens when a step fails?"
+                      "text": "Ego2Agent · Open-world navigation"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "card__tags"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "span",
+                  "attrs": {
+                    "class": "tag tag--green"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "Ego2Agent"
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "span",
+                  "attrs": {
+                    "class": "status status--preprint"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "In progress"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "world-copy"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "I connected a furnished home, a cathedral square and a café street in one walkable district. The route crosses several thresholds, so an agent can leave a room, pass a landmark and find its way back from a new viewpoint."
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "A physics-driven character in Godot reached all 1,350 waypoints along the 129 m route. The three films show the town from street level, inside the cathedral and from above."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "div",
+              "attrs": {
+                "data-scene-reel": "town"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "video",
+                  "attrs": {
+                    "src": "/experiments/quarter.mp4",
+                    "poster": "/experiments/quarter.jpg",
+                    "width": "1600",
+                    "height": "900",
+                    "preload": "none",
+                    "controls": "",
+                    "playsinline": "",
+                    "aria-label": "Town walk",
+                    "data-duration": "45 s",
+                    "data-caption": "Walk from the house through the square, enter the cathedral and continue through the stone gateway to the café street."
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/experiments/quarter.mp4"
+                      },
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "Open video"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "video",
+                  "attrs": {
+                    "src": "/experiments/cathedral.mp4",
+                    "poster": "/experiments/cathedral.jpg",
+                    "width": "1600",
+                    "height": "900",
+                    "preload": "none",
+                    "controls": "",
+                    "playsinline": "",
+                    "aria-label": "Inside the cathedral",
+                    "data-duration": "26 s",
+                    "data-caption": "Approach the west portals, cross the nave and turn toward a candlelit side chapel."
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/experiments/cathedral.mp4"
+                      },
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "Open video"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "video",
+                  "attrs": {
+                    "src": "/experiments/aerial.mp4",
+                    "poster": "/experiments/aerial.jpg",
+                    "width": "1600",
+                    "height": "900",
+                    "preload": "none",
+                    "controls": "",
+                    "playsinline": "",
+                    "aria-label": "Aerial view",
+                    "data-duration": "10 s",
+                    "data-caption": "See how the cathedral, houses and boulevard fit together in the larger city."
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/experiments/aerial.mp4"
+                      },
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "Open video"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "div",
+              "attrs": {
+                "id": "cathedral",
+                "class": "world-gallery-block"
+              },
+              "children": [
+                {
+                  "kind": "element",
+                  "tag": "h3",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "Modeling the Gothic cathedral"
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "I modeled the twin-tower façade, recessed portals and vaulted nave in Blender, then brought the church into Unreal Engine 5 and Godot. The rose window, organ and shafts of colored light give the same space distinct landmarks from opposite directions."
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "world-gallery"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/experiments/facade.webp",
+                            "class": "frame frame--zoom frame--cover model-view",
+                            "data-zoom": "",
+                            "data-caption": "Twin towers and the rose window above the three portals",
+                            "aria-label": "Enlarge figure: Twin towers and the rose window above the three portals"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "img",
+                              "attrs": {
+                                "src": "/experiments/facade.webp",
+                                "alt": "Twin towers and the rose window above the three portals",
+                                "width": "1600",
+                                "height": "900",
+                                "loading": "lazy",
+                                "decoding": "async"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "figcaption",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "West façade"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/experiments/nave.webp",
+                            "class": "frame frame--zoom frame--cover model-view",
+                            "data-zoom": "",
+                            "data-caption": "Sunlight crossing the nave toward the altar",
+                            "aria-label": "Enlarge figure: Sunlight crossing the nave toward the altar"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "img",
+                              "attrs": {
+                                "src": "/experiments/nave.webp",
+                                "alt": "Sunlight crossing the nave toward the altar",
+                                "width": "1600",
+                                "height": "900",
+                                "loading": "lazy",
+                                "decoding": "async"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "figcaption",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Nave and sanctuary"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/experiments/rose.webp",
+                            "class": "frame frame--zoom frame--cover model-view",
+                            "data-zoom": "",
+                            "data-caption": "The organ and rose window seen from inside the nave",
+                            "aria-label": "Enlarge figure: The organ and rose window seen from inside the nave"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "img",
+                              "attrs": {
+                                "src": "/experiments/rose.webp",
+                                "alt": "The organ and rose window seen from inside the nave",
+                                "width": "1600",
+                                "height": "900",
+                                "loading": "lazy",
+                                "decoding": "async"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "figcaption",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Looking back"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "p",
+              "attrs": {
+                "class": "world-credits"
+              },
+              "children": [
+                {
+                  "kind": "text",
+                  "text": "Rendered in Unreal Engine 5. The street adapts the "
+                },
+                {
+                  "kind": "element",
+                  "tag": "a",
+                  "attrs": {
+                    "href": "https://developer.nvidia.com/orca/amazon-lumberyard-bistro",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "Amazon Lumberyard Bistro"
+                    }
+                  ]
+                },
+                {
+                  "kind": "text",
+                  "text": " (NVIDIA ORCA, 2017, "
+                },
+                {
+                  "kind": "element",
+                  "tag": "a",
+                  "attrs": {
+                    "href": "https://creativecommons.org/licenses/by/4.0/",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "CC BY 4.0"
+                    }
+                  ]
+                },
+                {
+                  "kind": "text",
+                  "text": ") with new street connections, materials and lighting. Additional assets from "
+                },
+                {
+                  "kind": "element",
+                  "tag": "a",
+                  "attrs": {
+                    "href": "https://polyhaven.com/",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer"
+                  },
+                  "children": [
+                    {
+                      "kind": "text",
+                      "text": "Poly Haven"
+                    }
+                  ]
+                },
+                {
+                  "kind": "text",
+                  "text": " (CC0)."
+                }
+              ]
+            },
+            {
+              "kind": "element",
+              "tag": "h3",
+              "attrs": {
+                "id": "motion-feedback",
+                "class": "experiment-subhead"
+              },
+              "children": [
+                {
+                  "kind": "text",
+                  "text": "What happens when a step fails?"
                 }
               ]
             },
@@ -14915,41 +15174,6 @@
                   "children": [
                     {
                       "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "card__tags"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "span",
-                          "attrs": {
-                            "class": "tag tag--green"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "Ego2Agent"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "element",
-                          "tag": "span",
-                          "attrs": {
-                            "class": "status status--preprint"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "In progress"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
                       "tag": "p",
                       "attrs": {},
                       "children": [
@@ -14966,7 +15190,7 @@
                       "children": [
                         {
                           "kind": "text",
-                          "text": "In a Godot apartment, I asked a vision-language agent to reach the desk in the study. Its last forward command produced a collision and zero displacement. I replayed the same frame with four combinations of feedback."
+                          "text": "In a separate Godot apartment experiment, a vision-language agent tried to reach the study desk. Its last forward command produced a collision and zero displacement. I replayed the same frame with four combinations of feedback."
                         }
                       ]
                     },
@@ -15127,7 +15351,7 @@
                   "children": [
                     {
                       "kind": "text",
-                      "text": "From a demonstration to a grasp"
+                      "text": "SO-ARM101 · Grasping on hardware and in simulation"
                     }
                   ]
                 }
@@ -15165,15 +15389,32 @@
                       "children": [
                         {
                           "kind": "element",
-                          "tag": "img",
+                          "tag": "video",
                           "attrs": {
-                            "src": "/experiments/so-arm101.jpg",
-                            "alt": "Two simultaneous views of the physical arm grasping the carton",
+                            "src": "/experiments/pickup.mp4",
+                            "poster": "/experiments/so-arm101.jpg",
                             "width": "1280",
                             "height": "508",
-                            "loading": "lazy"
+                            "preload": "none",
+                            "controls": "",
+                            "playsinline": "",
+                            "aria-label": "SO-ARM101 · Hardware"
                           },
-                          "children": []
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/experiments/pickup.mp4"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Open video"
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "kind": "element",
@@ -15182,7 +15423,7 @@
                           "children": [
                             {
                               "kind": "text",
-                              "text": "The physical trial, seen from the wrist and the workbench."
+                              "text": "Physical pickup, 29 s. The wrist and workbench cameras show the grasp, hold and return."
                             }
                           ]
                         }
@@ -15217,7 +15458,7 @@
                       "children": [
                         {
                           "kind": "text",
-                          "text": "On the physical arm, a camera guided the gripper to the rim. The policy then closed the gripper and lifted the carton. Two cameras confirmed a 1.1-second hold in one trial."
+                          "text": "A camera guided the gripper to the rim. The policy then issued 199 commands to grasp and lift the carton. Both cameras confirmed a 1.1-second hold in one trial. A controller lowered the carton and released it."
                         }
                       ]
                     }
@@ -15257,7 +15498,7 @@
                             "preload": "none",
                             "controls": "",
                             "playsinline": "",
-                            "aria-label": "SO-ARM101 simulation"
+                            "aria-label": "MuJoCo · Simulation"
                           },
                           "children": [
                             {
@@ -15269,7 +15510,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Open simulation video"
+                                  "text": "Open video"
                                 }
                               ]
                             }
@@ -15511,16 +15752,116 @@
               "kind": "element",
               "tag": "div",
               "attrs": {
-                "class": "experiment"
+                "class": "experiment experiment--paired"
               },
               "children": [
                 {
                   "kind": "element",
                   "tag": "div",
                   "attrs": {
-                    "class": "experiment__media"
+                    "class": "experiment__media experiment__panel"
                   },
                   "children": [
+                    {
+                      "kind": "element",
+                      "tag": "h3",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "SO-101 · Hardware"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "video",
+                          "attrs": {
+                            "src": "/experiments/keyboard-hardware.mp4",
+                            "poster": "/experiments/keyboard-hardware.jpg",
+                            "width": "1120",
+                            "height": "436",
+                            "preload": "none",
+                            "controls": "",
+                            "playsinline": "",
+                            "aria-label": "SO-101 · Hardware"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/experiments/keyboard-hardware.mp4"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "Open video"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "figcaption",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "Physical keyboard, 4× speed. The wrist camera shows the key presses near the end of the command."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "I calibrated 11 key positions and stroke depths on a physical keyboard. The SO-101 typed and ran “echo hello world” on the computer. I used those measurements to simulate the finger pressing spring-loaded keys in MuJoCo."
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "The arm used calibrated movements on the physical keyboard. I tested the language model’s next-key decisions in simulation."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "experiment__media experiment__panel"
+                  },
+                  "children": [
+                    {
+                      "kind": "element",
+                      "tag": "h3",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "kind": "text",
+                          "text": "MuJoCo · Simulation"
+                        }
+                      ]
+                    },
                     {
                       "kind": "element",
                       "tag": "figure",
@@ -15537,7 +15878,7 @@
                             "preload": "none",
                             "controls": "",
                             "playsinline": "",
-                            "aria-label": "Robot typing simulation"
+                            "aria-label": "MuJoCo · Simulation"
                           },
                           "children": [
                             {
@@ -15549,7 +15890,7 @@
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "Open simulation video"
+                                  "text": "Open video"
                                 }
                               ]
                             }
@@ -15565,48 +15906,6 @@
                               "text": "MuJoCo replay of the clean command. The terminal updates when the simulated finger depresses a key."
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "kind": "element",
-                  "tag": "div",
-                  "attrs": {
-                    "class": "experiment__text"
-                  },
-                  "children": [
-                    {
-                      "kind": "element",
-                      "tag": "div",
-                      "attrs": {
-                        "class": "card__tags"
-                      },
-                      "children": [
-                        {
-                          "kind": "element",
-                          "tag": "span",
-                          "attrs": {
-                            "class": "tag tag--green"
-                          },
-                          "children": [
-                            {
-                              "kind": "text",
-                              "text": "SO-101 · MuJoCo"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "kind": "element",
-                      "tag": "p",
-                      "attrs": {},
-                      "children": [
-                        {
-                          "kind": "text",
-                          "text": "I calibrated 11 key positions and stroke depths on a physical keyboard. The SO-101 typed and ran “echo hello world” on the computer. I used those measurements to simulate the finger pressing spring-loaded keys in MuJoCo."
                         }
                       ]
                     },

@@ -8,16 +8,18 @@
 
 - About：本人介绍、研究方向、新闻、精选项目、全部论文和简要研究经历。
 - Research：六个研究方向卡片（具身智能、MR 成像与波谱、合成媒体检测、多模态与医学 AI、蛋白质语言模型、视频理解与三维视觉），以及中科院 / 国科大、浙大合作、UIUC 远程研究实习和本科研究经历的时间线和教育经历。
-- Publications：按年份分组，2027 年列出 ICLR 录用的 MedCaseAgent 和 TRACE。其余论文包括 MRM 投稿、ClueAegis、MRL、赵传文一作的 JPCL、本人一作的 ISMRM 2026 Power Pitch Oral 和本科 IJMS 论文。每篇保留完整作者顺序和状态，可展开 Summary。
+- Publications：按年份分组，2027 年列出 ICLR 录用的 MedCaseAgent 和 TRACE。其余论文包括 MRM 投稿、ClueAegis、MRL、赵传文一作的 JPCL、ISMRM 2026 录用摘要 和本科 IJMS 论文。每篇保留完整作者顺序和状态，可展开 Summary。
 - [Projects](https://chuhongkang.com/projects/) 按具身智能、视觉与医学 AI、论文分组，沿用双栏卡片。首页精选 Ego2Agent、SO-ARM101、MedWorld-JEPA 和 VideoAudience。
-- [具身实验页](https://chuhongkang.com/projects/embodied/) 展示 Ego2Agent 的四次固定画面回放、SO-ARM101 真机与仿真、空间记忆任务示意图和键盘输入回放。项目简介和实验文字来自 `backend/content/public_profile.json`，素材在 `frontend/public/experiments/`。导航实验按无反馈、里程计、碰撞、两者都有的顺序读取四次决策，访客切换反馈即可对比。两个视频均为本地仿真结果，按需播放。
+- [具身实验页](https://chuhongkang.com/projects/embodied/) 展示 Ego2Agent 的四次固定画面回放、SO-ARM101 真机与仿真、空间记忆任务示意图和键盘输入回放。项目简介和实验文字来自 `backend/content/public_profile.json`，素材在 `frontend/public/experiments/`。导航实验按无反馈、里程计、碰撞、两者都有的顺序读取四次决策，访客切换反馈即可对比。页面提供城镇漫游、教堂、航拍三段实景渲染和教堂模型图。两组机械臂实验各有真机与仿真回放，所有视频均按需播放。
 - Vertebrae Study：`/projects/vertebrae/` 的椎骨分割研究展示，副标题为 SuPreM vertebrae segmentation and postprocessing。包含两例官方CT的前后对比、改动定位、窗宽窗位、标签筛选、真实3D曲面和逐椎骨统计。任务来源注明 JHU 的 Zongwei Zhou 实验室和 SuPreM / AbdomenAtlasDemo；明确区分后处理改动与准确率评价。旧 `/demo/` 链接自动跳转到新地址，保留查询参数和锚点。
 - CV / Resume：按本人要求从导航、页面、下载和公开 API 数据中移除。原本站 PDF 与预览仅保留在本地 `artifacts/documents/`，不会发布。
 - Teaching / Personal：暂无本人确认的内容，不出现在导航；旧网址保留空状态。
 
 顶栏导航固定在页面上方，手机上收为菜单。导航支持手机菜单、Escape 关闭、历史返回和论文锚点（研究经历中的论文标签跳到 Publications 对应条目）。页面使用 React + TypeScript + Vite；FastAPI 的 `/api/reference.json` 提供经过 Pydantic 验证的内容数据。前端使用根据内容生成的版本号读取 API，防止更新后继续显示旧的缓存标签。兼容入口 `/api/site.json` 返回同一份本人内容，旧的演示数据不再发布。
 
-2026 年 12 月更新了 MedCaseAgent（一作）和 TRACE（二作）的 ICLR 2027 录用信息。首页新闻中的论文名分别链接到 Publications 的对应条目。MedCaseAgent 保留 arXiv 论文和 PDF 原链接，TRACE 保留 OpenReview、arXiv 和 Figure 2 链接。旧 MDLE 演示附件仍不进入网站发布目录。
+2026 年 12 月更新了 MedCaseAgent（一作）和 TRACE（二作）的 ICLR 2027 录用信息。首页新闻中的论文名分别链接到 Publications 的对应条目。MedCaseAgent 以 OpenReview 为主链接，保留 arXiv 与公开 PDF，TRACE 保留 OpenReview、arXiv 和 Figure 2 链接。旧 MDLE 演示附件仍不进入网站发布目录。
+
+主页和页脚的 Email 按钮显示校邮地址和复制操作，保留打开邮件应用的选项。ISMRM 与 IJMS 条目使用 Accepted，按 `show_role` 控制额外署名标签，作者顺序不变。
 
 ## 论文预览图（2026-11-23）
 
@@ -44,7 +46,7 @@
 
 脚本把下载缓存到 `.runtime/paper-previews/`（不进 Git），将 WebP 输出到 `frontend/public/papers/`。所有预览图保留完整图和原始比例（长边最多 1800px），不再补白至 800×500。若要换成本人提供的图，直接放入 `frontend/public/papers/<id>.webp`（任意比例）并把 `preview` 改成 `src` 形式即可。
 
-首页的 Selected Projects 和 Projects 页展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。两张图与论文预览使用同样的 2:1 图框，点击可查看大图。PDF 链接指向 GitHub 上的对应文件，需要仓库访问权限。
+首页的 Selected Projects 和 Projects 页展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。两张图与论文预览使用同样的 2:1 图框，点击可查看大图。两份稿件均为私有文件。项目卡片和大图只展示标题、简介和配图，不链接稿件或仓库。
 
 Projects 中 Vertebrae Study 的预览图 `frontend/public/figures/vertebrae-study.webp` 截自线上 `/projects/vertebrae/` 的 Before/After 矢状面视图（2× 截图，裁成 16:10）；该图在图框中铺满显示（`fit: cover`）。
 

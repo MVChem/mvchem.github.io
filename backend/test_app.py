@@ -42,7 +42,20 @@ class PortfolioTests(unittest.TestCase):
             self.assertIn('/projects/embodied/#' + name, links)
         card_ids = {node.attrs.get('id') for node in cards if node.tag == 'article'}
         self.assertTrue(({'medworld-jepa', 'videoaudience', 'vertebrae-study', 'vidfm3d'} | ids) <= card_ids)
-        self.assertEqual(sum(node.tag == 'video' for node in details), 2)
+        self.assertEqual(sum(node.tag == 'video' for node in details), 7)
+        for title in ('medworld-jepa', 'videoaudience'):
+            card = next(n for n in cards if n.attrs.get('id') == title)
+            self.assertFalse(any(n.tag == 'a' and ('data-zoom' not in n.attrs or 'data-link' in n.attrs)
+                                 for n in elements(card)))
+        self.assertTrue(any(n.attrs.get('id') == 'cathedral' for n in details))
+        self.assertIn('/experiments/pickup.mp4', {n.attrs.get('src') for n in details})
+        self.assertIn('/experiments/keyboard-hardware.mp4', {n.attrs.get('src') for n in details})
+        for route, prefix in [('/', 'selected-'), ('/publications', '')]:
+            for name in ('ismrm-2026', 'ijms-druggable-proteins'):
+                paper = next(n for n in elements(REFERENCE.pages[route]) if n.attrs.get('id') == prefix + name)
+                self.assertIn('Accepted', paper.model_dump_json())
+                self.assertNotIn('First author', paper.model_dump_json())
+                self.assertNotIn('Power Pitch Oral', paper.model_dump_json())
         replay = next(n for n in details if n.attrs.get('data-replay') == 'navigation')
         self.assertEqual(len(replay.children), 4)
         public = Path(__file__).resolve().parents[1] / 'frontend/public'
@@ -68,11 +81,11 @@ class PortfolioTests(unittest.TestCase):
 
     def test_public_content_excludes_private_work_and_reference_author(self):
         content = REFERENCE.model_dump_json().lower()
-        for excluded in ('cfmmp2xvbk', 'tgdnyovybf', 'chen fang', 'chenfang', 'medxr',
+        for excluded in ('medworld-jepa.pdf', 'videoaudience.pdf', 'mvchem/27cvpr/', 'mvchem/cvpr_project/', 'tgdnyovybf', 'chen fang', 'chenfang', 'medxr',
                          'gazeagent', 'audioguard', 'nyulangone', 'nowmad', 'chenf3@'):
             self.assertNotIn(excluded, content)
         self.assertIn('/photos/chuhongkang-centered.png', REFERENCE.profile.model_dump_json())
-        for reference in ('2610.32258', 'MedCaseAgent', 'erYE1VciKv', '10.1016/j.mrl.2026.200272', '10.1021/acs.jpclett.5c03529',
+        for reference in ('https://openreview.net/forum?id=cfmMp2xvbk', '2610.32258', 'MedCaseAgent', 'erYE1VciKv', '10.1016/j.mrl.2026.200272', '10.1021/acs.jpclett.5c03529',
                           'ISMRM 2026', '10.3390/ijms25084507'):
             self.assertIn(reference.lower(), content)
 

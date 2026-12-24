@@ -406,8 +406,6 @@ button { font: inherit; }
 .hero__topics a:hover { text-decoration: underline; }
 .card__figure.frame--cover { padding: 0; }
 #so-arm101 .card__figure img { object-position: right; }
-#ego2agent .card__figure { background: #ebe9e4; }
-#ego2agent .card__figure img { object-fit: contain; }
 #vidfm3d .card__figure img { object-position: center 3%; }
 .experiment-links { margin-top: 18px; }
 .experiment-links + .section { margin-top: 40px; }
@@ -435,4 +433,63 @@ button { font: inherit; }
   .experiment { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .experiment__panel video, .experiment__panel img { aspect-ratio: auto; }
   .experiment__text { font-size: 15px; gap: 12px; }
+}
+
+/* First-person navigation and architectural views. */
+#ego2agent .card__figure img { object-position: 50% 20%; }
+.world-copy { margin: 16px 0 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; color: var(--ink-2); }
+.reel { display: grid; grid-template-columns: minmax(0, 2.5fr) minmax(250px, 1fr); gap: 10px 20px; align-items: start; }
+.reel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101519; border-radius: var(--radius); }
+.reel p, .world-credits { color: var(--ink-2); font-size: 13.5px; }
+.reel__choices { display: grid; gap: 12px; height: 100%; }
+.reel__choices button {
+  display: grid; grid-template-columns: 44% minmax(0, 1fr); gap: 12px; align-items: center;
+  text-align: left; padding: 10px; font-size: 14px; line-height: 1.4; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); font-weight: 600; border-radius: var(--radius); cursor: pointer;
+}
+.reel__choices button:hover { border-color: var(--accent-2); }
+.reel__choices button[aria-pressed="true"] { color: var(--accent); background: var(--accent-soft); border-color: var(--accent-2); }
+.reel__choices img { width: 100%; border-radius: var(--radius-sm); }
+.reel__choices small { display: flex; gap: 5px; align-items: center; margin-top: 5px; font-weight: 500; font-size: 13px; color: var(--ink-2); }
+.world-gallery-block, .experiment-subhead { margin-top: 36px; }
+.world-gallery-block h3, .experiment-subhead { margin-bottom: 12px; font-size: 21px; line-height: 1.3; }
+.world-gallery-block p { color: var(--ink-2); max-width: 90ch; }
+.world-gallery { margin-top: 18px; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 15px; }
+.world-gallery .model-view { aspect-ratio: 16 / 9; }
+.world-gallery figcaption { margin-top: 6px; color: var(--ink-2); font-weight: 500; font-size: 14px; }
+.world-credits { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+@media (max-width: 850px) {
+  .reel, .world-copy { grid-template-columns: 1fr; gap: 12px; font-size: 15px; }
+  .reel__choices { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+  .reel__choices button { display: flex; flex-direction: column; align-items: start; gap: 7px; padding: 6px; font-size: 13px; }
+  .reel__choices small { margin-top: 2px; font-size: 12px; }
+}
+@media (max-width: 590px) {
+  .world-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+  .world-gallery figure:first-child { grid-column: 1 / -1; }
+  .world-gallery figcaption { font-size: 13px; }
+  .reel__choices button { overflow-wrap: anywhere; font-size: 12.5px; }
+}
+
+/* Email also works when the visitor has no mail handler. */
+.contact-dialog {
+  margin: auto; width: min(400px, calc(100% - 32px)); padding: 0; background: var(--surface);
+  border: 1px solid var(--line-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow); color: var(--ink);
+}
+.contact-dialog::backdrop { background: rgb(12 20 28 / 42%); }
+.contact-dialog > div { padding: 20px 22px 12px; }
+.contact-dialog header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.contact-dialog h2 { font-size: 22px; }
+.contact-dialog header button { border: 0; background: none; font-size: 23px; color: var(--ink-2); cursor: pointer; padding: 0 6px; }
+.contact-dialog input {
+  display: block; width: 100%; margin: 14px 0; border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: var(--sunk); padding: 11px; color: var(--ink); font: 15px var(--sans);
+}
+.contact-dialog .button { flex: 1; justify-content: center; white-space: nowrap; }
+.contact-dialog .buttons button { color: var(--blue); background: var(--blue-bg); border-color: var(--blue-line); }
+.contact-dialog [role="status"] { min-height: 21px; margin-top: 8px; color: var(--green); font-size: 13px; }
+@media (max-width: 380px) {
+  .contact-dialog > div { padding: 15px 12px 8px; }
+  .contact-dialog input { font-size: 13px; }
+  .contact-dialog .button { font-size: 13px; padding: 0 10px; }
 }

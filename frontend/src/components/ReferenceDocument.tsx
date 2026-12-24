@@ -1,6 +1,8 @@
 import { createElement, type CSSProperties, type ReactNode } from 'react'
 import FeedbackReplay from './FeedbackReplay'
-import type { RichNode } from '../reference-types'
+import EmailContact from './EmailContact'
+import SceneReel from './SceneReel'
+import type { ElementNode, RichNode } from '../reference-types'
 
 const names: Record<string, string> = {
   playsinline: 'playsInline', class: 'className', for: 'htmlFor', tabindex: 'tabIndex', datetime: 'dateTime', srcset: 'srcSet',
@@ -21,6 +23,14 @@ function inlineStyle(value: string): CSSProperties {
 /** Render validated page content (see backend/reference.py) as React elements. */
 export function DocumentNode({ node, children }: { node: RichNode; children?: ReactNode }): ReactNode {
   if (node.kind === 'text') return node.text
+  if (node.tag === 'a' && node.attrs.class === 'button' && node.attrs.href?.startsWith('mailto:')) {
+    return <EmailContact address={node.attrs.href.slice(7)}>
+      {node.children.map((child, index) => <DocumentNode key={index} node={child} />)}
+    </EmailContact>
+  }
+  if (node.attrs['data-scene-reel'] === 'town') {
+    return <SceneReel clips={node.children.filter((child): child is ElementNode => child.kind === 'element' && child.tag === 'video')} />
+  }
   if (node.attrs['data-replay'] === 'navigation') {
     return <FeedbackReplay decisions={node.children.map((child, index) => <DocumentNode key={index} node={child} />)} />
   }
