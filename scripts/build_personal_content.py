@@ -369,8 +369,7 @@ def site(data: dict) -> dict:
             el('p', 'Master’s student in Computer Science, University of the Chinese Academy of Sciences', cls='hero__role'),
             el('p', data['intro'], cls='hero__bio'),
             el('p', 'I worked with researchers at Zhejiang University on synthetic image and video detection and '
-                    'collaborate remotely with UIUC on medical AI. I studied Computer Science and Technology at '
-                    'Shanghai Ocean University.', cls='hero__bio'),
+                    'collaborate remotely with UIUC on medical AI.', cls='hero__bio'),
             el('ul', *(el('li', el('a', t, href='/projects/#embodied-ai') if t == 'Embodied AI' else t[0].upper() + t[1:],
                           cls='tag tag--' + TOPIC_TONES[i % 4]) for i, t in enumerate(topics)),
                cls='tags hero__topics', aria_label='Research interests'),
