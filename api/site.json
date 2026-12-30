@@ -1627,7 +1627,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
+                        "data-link": "https://github.com/MVChem/cvpr_project",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -1682,8 +1684,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -1697,6 +1710,31 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -1720,7 +1758,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
+                        "data-link": "https://github.com/MVChem/27cvpr",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -1775,8 +1815,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -1790,6 +1841,31 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -4251,13 +4327,15 @@
                           "kind": "element",
                           "tag": "a",
                           "attrs": {
-                            "href": "/projects#medworld-jepa",
+                            "href": "https://github.com/MVChem/cvpr_project",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
                             "class": "chip chip--quiet"
                           },
                           "children": [
                             {
                               "kind": "text",
-                              "text": "MedWorld-JEPA"
+                              "text": "MedWorld-JEPA · GitHub (private)"
                             }
                           ]
                         },
@@ -5670,7 +5748,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
+                        "data-link": "https://github.com/MVChem/cvpr_project",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -5725,8 +5805,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -5740,6 +5831,31 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -5763,7 +5879,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
+                        "data-link": "https://github.com/MVChem/27cvpr",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -5818,8 +5936,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -5833,6 +5962,31 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -8294,13 +8448,15 @@
                           "kind": "element",
                           "tag": "a",
                           "attrs": {
-                            "href": "/projects#medworld-jepa",
+                            "href": "https://github.com/MVChem/cvpr_project",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
                             "class": "chip chip--quiet"
                           },
                           "children": [
                             {
                               "kind": "text",
-                              "text": "MedWorld-JEPA"
+                              "text": "MedWorld-JEPA · GitHub (private)"
                             }
                           ]
                         },
@@ -9062,12 +9218,14 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "/projects#medworld-jepa"
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "MedWorld-JEPA"
+                                  "text": "MedWorld-JEPA · GitHub (private)"
                                 }
                               ]
                             },
@@ -9282,12 +9440,14 @@
                               "kind": "element",
                               "tag": "a",
                               "attrs": {
-                                "href": "/projects#videoaudience"
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
                               },
                               "children": [
                                 {
                                   "kind": "text",
-                                  "text": "VideoAudience"
+                                  "text": "VideoAudience · GitHub (private)"
                                 }
                               ]
                             },
@@ -9812,13 +9972,15 @@
                           "kind": "element",
                           "tag": "a",
                           "attrs": {
-                            "href": "/projects#medworld-jepa",
+                            "href": "https://github.com/MVChem/cvpr_project",
+                            "target": "_blank",
+                            "rel": "noopener noreferrer",
                             "class": "chip chip--quiet"
                           },
                           "children": [
                             {
                               "kind": "text",
-                              "text": "MedWorld-JEPA"
+                              "text": "MedWorld-JEPA · GitHub (private)"
                             }
                           ]
                         },
@@ -13356,7 +13518,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
-                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                        "aria-label": "Enlarge figure: MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
+                        "data-link": "https://github.com/MVChem/cvpr_project",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -13411,8 +13575,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -13426,6 +13601,31 @@
                             {
                               "kind": "text",
                               "text": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/cvpr_project",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -13449,7 +13649,9 @@
                         "class": "frame frame--zoom card__figure",
                         "data-zoom": "",
                         "data-caption": "VideoAudience: Learning to Understand Videos from Their Audiences",
-                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences"
+                        "aria-label": "Enlarge figure: VideoAudience: Learning to Understand Videos from Their Audiences",
+                        "data-link": "https://github.com/MVChem/27cvpr",
+                        "data-link-label": "GitHub (private)"
                       },
                       "children": [
                         {
@@ -13504,8 +13706,19 @@
                           },
                           "children": [
                             {
-                              "kind": "text",
-                              "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "VideoAudience: Learning to Understand Videos from Their Audiences"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -13519,6 +13732,31 @@
                             {
                               "kind": "text",
                               "text": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "chips"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "https://github.com/MVChem/27cvpr",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "class": "chip"
+                              },
+                              "children": [
+                                {
+                                  "kind": "text",
+                                  "text": "GitHub (private)"
+                                }
+                              ]
                             }
                           ]
                         }
