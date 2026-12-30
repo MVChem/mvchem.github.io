@@ -267,14 +267,14 @@
       "title": "MedWorld-JEPA: Learning a Medical World Model from Longitudinal Observations",
       "summary": "Learns how a patient's condition changes over time from medical images taken at different visits. Given one examination, the model interprets current findings and forecasts changes over a specified interval.",
       "preview": {"src": "/figures/medworld-jepa-fig2.webp", "width": 1651, "height": 560},
-      "links": []
+      "links": [{"kind": "repository", "label": "GitHub (private)", "url": "https://github.com/MVChem/cvpr_project"}]
     },
     {
       "id": "videoaudience",
       "title": "VideoAudience: Learning to Understand Videos from Their Audiences",
       "summary": "Uses viewer comments during training to teach a video agent how to gather evidence and interpret events in context. The trained agent can analyze new videos without access to viewer comments.",
       "preview": {"src": "/figures/videoaudience-fig1.webp"},
-      "links": []
+      "links": [{"kind": "repository", "label": "GitHub (private)", "url": "https://github.com/MVChem/27cvpr"}]
     }
   ],
   "papers": [

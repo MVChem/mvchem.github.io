@@ -11,6 +11,13 @@ from scripts.export_static import export_static
 from backend.demo import load_manifest
 
 
+def elements(node):
+    if node.kind == 'element':
+        yield node
+        for child in node.children:
+            yield from elements(child)
+
+
 class PortfolioTests(unittest.TestCase):
     def test_reference_contract_and_content(self):
         with TestClient(app) as client:
@@ -25,13 +32,32 @@ class PortfolioTests(unittest.TestCase):
             self.assertIn('/projects/vertebrae', snapshot.pages)
             self.assertNotIn('/demo', snapshot.pages)
 
-    def test_embodied_projects_and_experiment_assets(self):
-        def elements(node):
-            if node.kind == 'element':
-                yield node
-                for child in node.children:
-                    yield from elements(child)
+    def test_private_projects_link_to_repository_roots(self):
+        repos = {
+            'medworld-jepa': 'https://github.com/MVChem/cvpr_project',
+            'videoaudience': 'https://github.com/MVChem/27cvpr',
+        }
+        for route in ('/', '/about', '/projects', '/researches'):
+            nodes = list(elements(REFERENCE.pages[route]))
+            for project, url in repos.items():
+                with self.subTest(route=route, project=project):
+                    if route == '/researches':
+                        area = next(n for n in nodes if n.attrs.get('id') == 'areas')
+                        self.assertTrue(any(n.attrs.get('href') == url for n in elements(area)))
+                    else:
+                        card = next(n for n in nodes if n.attrs.get('id') == project)
+                        links = [n for n in elements(card) if n.tag == 'a']
+                        figure = next(n for n in links if 'data-zoom' in n.attrs)
+                        self.assertEqual(figure.attrs['data-link'], url)
+                        self.assertEqual(figure.attrs['data-link-label'], 'GitHub (private)')
+                        self.assertEqual([n.attrs['href'] for n in links if n != figure], [url, url])
+                        self.assertIn('GitHub (private)', [n.children[0].text for n in links if n != figure])
+                    self.assertFalse(any(n.attrs.get('href') == '/projects#' + project for n in nodes))
+                    for anchor in (n for n in nodes if n.attrs.get('href') == url):
+                        self.assertEqual(anchor.attrs['target'], '_blank')
+                        self.assertEqual(anchor.attrs['rel'], 'noopener noreferrer')
 
+    def test_embodied_projects_and_experiment_assets(self):
         ids = {'ego2agent', 'so-arm101', 'supersensing', 'robot-typing'}
         cards = list(elements(REFERENCE.pages['/projects']))
         details = list(elements(REFERENCE.pages['/projects/embodied']))
@@ -50,10 +76,6 @@ class PortfolioTests(unittest.TestCase):
         heading = next(n for n in details if n.attrs.get('id') == 'ego2agent-title')
         self.assertIn('Body Sense', heading.model_dump_json())
         self.assertEqual(sum(node.tag == 'video' for node in details), 7)
-        for title in ('medworld-jepa', 'videoaudience'):
-            card = next(n for n in cards if n.attrs.get('id') == title)
-            self.assertFalse(any(n.tag == 'a' and ('data-zoom' not in n.attrs or 'data-link' in n.attrs)
-                                 for n in elements(card)))
         self.assertTrue(any(n.attrs.get('id') == 'cathedral' for n in details))
         self.assertIn('/experiments/pickup.mp4', {n.attrs.get('src') for n in details})
         self.assertIn('/experiments/keyboard-hardware.mp4', {n.attrs.get('src') for n in details})

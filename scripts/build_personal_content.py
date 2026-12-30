@@ -151,7 +151,7 @@ def media_size(src: str) -> tuple[int, int]:
     return image_size(src)
 
 
-def figure(data: dict, title: str, cls: str, *, url: str = '', zoom_link: str = '') -> dict:
+def figure(data: dict, title: str, cls: str, *, url: str = '', zoom_link: dict | None = None) -> dict:
     """A figure in a fixed 2:1 frame. It opens full size unless `url` points elsewhere."""
     width, height = media_size(data['src'])
     image = el('img', src=data['src'], alt=data.get('alt', 'Figure from ' + title), width=str(width), height=str(height),
@@ -159,7 +159,9 @@ def figure(data: dict, title: str, cls: str, *, url: str = '', zoom_link: str = 
     fit = ' frame--cover' if data.get('fit') == 'cover' else ''
     if url:
         return el('a', image, href=url, cls=f'frame{fit} {cls}', tabindex='-1', aria_hidden='true')
-    extra = {'data_link': zoom_link} if zoom_link else {}
+    extra = {'data_link': zoom_link['url']} if zoom_link else {}
+    if zoom_link and zoom_link.get('kind') == 'repository':
+        extra['data_link_label'] = zoom_link['label']
     return el('a', image, href=data['src'], cls=f'frame frame--zoom{fit} {cls}', data_zoom='', data_caption=title,
               aria_label='Enlarge figure: ' + title, **extra)
 
@@ -173,19 +175,20 @@ def publication(paper: dict, prefix: str = '', summary: bool = False) -> dict:
             el('p', *venue, cls='pub__venue'), links(paper)]
     if summary:
         body.append(el('details', el('summary', 'Summary'), el('p', paper['summary']), cls='pub__summary'))
-    return el('li', figure(paper['preview'], paper['title'], 'pub__figure', zoom_link=url),
+    return el('li', figure(paper['preview'], paper['title'], 'pub__figure', zoom_link=paper['links'][0]),
               el('div', *body, cls='pub__body'), cls='pub', id=prefix + paper['id'])
 
 
 def card(item: dict, meta: str = '', badge: dict | None = None) -> dict:
-    url = item['links'][0]['url'] if item.get('links') else ''
+    primary = item['links'][0] if item.get('links') else None
+    url = primary['url'] if primary else ''
     internal = url.startswith('/projects/')
     title_link = el('a', item['title'], href=url) if internal else external(item['title'], url) if url else item['title']
     if item.get('study', {}).get('ongoing'):
         badge = el('span', 'In progress', cls='status status--preprint')
     head = [area_tag(item['id'])] + ([badge] if badge else [])
     return el('article',
-        figure(item['preview'], item['title'], 'card__figure', url=url if internal else '', zoom_link='' if internal else url),
+        figure(item['preview'], item['title'], 'card__figure', url=url if internal else '', zoom_link=primary),
         el('div',
             el('div', *head, cls='card__tags'),
             el('h3', title_link, cls='card__title'),
@@ -287,12 +290,12 @@ def embodied_page(studies: list[dict]) -> dict:
                 kind='embodied')
 
 
-def work_path(item: dict) -> str:
-    return ('/publications#' if 'authors' in item else '/projects#') + item['id']
-
-
-def work_link(item: dict) -> dict:
-    return el('a', short(item), href=work_path(item))
+def work_link(item: dict, cls: str = '') -> dict:
+    if item.get('links') and item['links'][0].get('kind') == 'repository':
+        repo = item['links'][0]
+        return external(f"{short(item)} · {repo['label']}", repo['url'], cls)
+    path = ('/publications#' if 'authors' in item else '/projects#') + item['id']
+    return el('a', short(item), href=path, **({'cls': cls} if cls else {}))
 
 
 def experience(item: dict, works: dict, compact: bool = False) -> dict:
@@ -306,7 +309,7 @@ def experience(item: dict, works: dict, compact: bool = False) -> dict:
         body.append(el('ul', *(el('li', x) for x in item['bullets']), cls='timeline__list'))
     if item['work_ids']:
         work_items = [works[work_id] for work_id in item['work_ids']]
-        body.append(el('div', *(el('a', short(work), href=work_path(work), cls='chip chip--quiet')
+        body.append(el('div', *(work_link(work, 'chip chip--quiet')
                                 for work in work_items), cls='chips'))
     return el('li', *body, cls='timeline__item timeline__item--institution',
               id=item['id'] if not compact else 'home-' + item['id'])

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-export interface Zoom { src: string; caption: string; link?: string; opener?: HTMLElement | null }
+export interface Zoom { src: string; caption: string; link?: string; linkLabel?: string; opener?: HTMLElement | null }
 
 /** Full-size view of a paper or project figure. */
 export default function Lightbox({ zoom, onClose }: { zoom: Zoom; onClose: () => void }) {
@@ -28,7 +28,10 @@ export default function Lightbox({ zoom, onClose }: { zoom: Zoom; onClose: () =>
     </button>
     <figure className="lightbox__figure">
       <img src={zoom.src} alt={zoom.caption} />
-      <figcaption><span>{zoom.caption}</span>{zoom.link && <a href={zoom.link} target="_blank" rel="noopener noreferrer">Open paper ↗</a>}</figcaption>
+      <figcaption>
+        <span>{zoom.caption}</span>
+        {zoom.link && <a href={zoom.link} target="_blank" rel="noopener noreferrer">{zoom.linkLabel ?? 'Open paper'} ↗</a>}
+      </figcaption>
     </figure>
   </div>
 }

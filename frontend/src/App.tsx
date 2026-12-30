@@ -41,7 +41,8 @@ export default function App() {
       const anchor = (event.target as Element).closest<HTMLAnchorElement>('a[href]')
       if (anchor?.dataset.zoom !== undefined) {
         event.preventDefault()
-        setZoom({ src: anchor.getAttribute('href')!, caption: anchor.dataset.caption ?? '', link: anchor.dataset.link, opener: anchor })
+        setZoom({ src: anchor.getAttribute('href')!, caption: anchor.dataset.caption ?? '',
+          link: anchor.dataset.link, linkLabel: anchor.dataset.linkLabel, opener: anchor })
         return
       }
       if (!anchor || anchor.target || anchor.hasAttribute('download')) return

@@ -46,7 +46,7 @@
 
 脚本把下载缓存到 `.runtime/paper-previews/`（不进 Git），将 WebP 输出到 `frontend/public/papers/`。所有预览图保留完整图和原始比例（长边最多 1800px），不再补白至 800×500。若要换成本人提供的图，直接放入 `frontend/public/papers/<id>.webp`（任意比例）并把 `preview` 改成 `src` 形式即可。
 
-首页的 Selected Projects 和 Projects 页展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。两张图与论文预览使用同样的 2:1 图框，点击可查看大图。两份稿件均为私有文件。项目卡片和大图只展示标题、简介和配图，不链接稿件或仓库。
+首页的 Selected Projects 和 Projects 页展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。点击图片可查看大图。项目标题、卡片和大图中的 `GitHub (private)` 链接，以及 Research 和 Experience 中的同名项目，均在新标签页打开对应的私有仓库首页。访客需登录有权限的 GitHub 账号才能访问。网站不托管或直接链接这两份稿件。
 
 Projects 中 Vertebrae Study 的预览图 `frontend/public/figures/vertebrae-study.webp` 截自线上 `/projects/vertebrae/` 的 Before/After 矢状面视图（2× 截图，裁成 16:10）；该图在图框中铺满显示（`fit: cover`）。
 
