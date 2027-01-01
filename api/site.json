@@ -326,6 +326,144 @@
                 ]
               }
             ]
+          },
+          {
+            "kind": "element",
+            "tag": "a",
+            "attrs": {
+              "href": "/resume/Hongkang_Chu_CV_ZH.pdf",
+              "download": "Hongkang_Chu_CV_ZH.pdf",
+              "class": "button button--download",
+              "aria-label": "下载储红康中文简历 PDF",
+              "lang": "zh-CN"
+            },
+            "children": [
+              {
+                "kind": "element",
+                "tag": "svg",
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "width": "16",
+                  "height": "16",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round",
+                  "aria-hidden": "true",
+                  "class": "icon"
+                },
+                "children": [
+                  {
+                    "kind": "element",
+                    "tag": "path",
+                    "attrs": {
+                      "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                    },
+                    "children": []
+                  },
+                  {
+                    "kind": "element",
+                    "tag": "polyline",
+                    "attrs": {
+                      "points": "7 10 12 15 17 10"
+                    },
+                    "children": []
+                  },
+                  {
+                    "kind": "element",
+                    "tag": "line",
+                    "attrs": {
+                      "x1": "12",
+                      "x2": "12",
+                      "y1": "15",
+                      "y2": "3"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "element",
+                "tag": "span",
+                "attrs": {},
+                "children": [
+                  {
+                    "kind": "text",
+                    "text": "中文简历 (PDF)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "element",
+            "tag": "a",
+            "attrs": {
+              "href": "/resume/Hongkang_Chu_CV_EN.pdf",
+              "download": "Hongkang_Chu_CV_EN.pdf",
+              "class": "button button--download",
+              "aria-label": "Download Hongkang Chu English CV PDF",
+              "lang": "en"
+            },
+            "children": [
+              {
+                "kind": "element",
+                "tag": "svg",
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "width": "16",
+                  "height": "16",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round",
+                  "aria-hidden": "true",
+                  "class": "icon"
+                },
+                "children": [
+                  {
+                    "kind": "element",
+                    "tag": "path",
+                    "attrs": {
+                      "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                    },
+                    "children": []
+                  },
+                  {
+                    "kind": "element",
+                    "tag": "polyline",
+                    "attrs": {
+                      "points": "7 10 12 15 17 10"
+                    },
+                    "children": []
+                  },
+                  {
+                    "kind": "element",
+                    "tag": "line",
+                    "attrs": {
+                      "x1": "12",
+                      "x2": "12",
+                      "y1": "15",
+                      "y2": "3"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "element",
+                "tag": "span",
+                "attrs": {},
+                "children": [
+                  {
+                    "kind": "text",
+                    "text": "English CV (PDF)"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -785,6 +923,144 @@
                             {
                               "kind": "text",
                               "text": "UCAS"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/resume/Hongkang_Chu_CV_ZH.pdf",
+                        "download": "Hongkang_Chu_CV_ZH.pdf",
+                        "class": "button button--download",
+                        "aria-label": "下载储红康中文简历 PDF",
+                        "lang": "zh-CN"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "svg",
+                          "attrs": {
+                            "viewBox": "0 0 24 24",
+                            "width": "16",
+                            "height": "16",
+                            "fill": "none",
+                            "stroke": "currentColor",
+                            "stroke-width": "2",
+                            "stroke-linecap": "round",
+                            "stroke-linejoin": "round",
+                            "aria-hidden": "true",
+                            "class": "icon"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "path",
+                              "attrs": {
+                                "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "polyline",
+                              "attrs": {
+                                "points": "7 10 12 15 17 10"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "line",
+                              "attrs": {
+                                "x1": "12",
+                                "x2": "12",
+                                "y1": "15",
+                                "y2": "3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "中文简历 (PDF)"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/resume/Hongkang_Chu_CV_EN.pdf",
+                        "download": "Hongkang_Chu_CV_EN.pdf",
+                        "class": "button button--download",
+                        "aria-label": "Download Hongkang Chu English CV PDF",
+                        "lang": "en"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "svg",
+                          "attrs": {
+                            "viewBox": "0 0 24 24",
+                            "width": "16",
+                            "height": "16",
+                            "fill": "none",
+                            "stroke": "currentColor",
+                            "stroke-width": "2",
+                            "stroke-linecap": "round",
+                            "stroke-linejoin": "round",
+                            "aria-hidden": "true",
+                            "class": "icon"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "path",
+                              "attrs": {
+                                "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "polyline",
+                              "attrs": {
+                                "points": "7 10 12 15 17 10"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "line",
+                              "attrs": {
+                                "x1": "12",
+                                "x2": "12",
+                                "y1": "15",
+                                "y2": "3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "English CV (PDF)"
                             }
                           ]
                         }
@@ -4906,6 +5182,144 @@
                             {
                               "kind": "text",
                               "text": "UCAS"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/resume/Hongkang_Chu_CV_ZH.pdf",
+                        "download": "Hongkang_Chu_CV_ZH.pdf",
+                        "class": "button button--download",
+                        "aria-label": "下载储红康中文简历 PDF",
+                        "lang": "zh-CN"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "svg",
+                          "attrs": {
+                            "viewBox": "0 0 24 24",
+                            "width": "16",
+                            "height": "16",
+                            "fill": "none",
+                            "stroke": "currentColor",
+                            "stroke-width": "2",
+                            "stroke-linecap": "round",
+                            "stroke-linejoin": "round",
+                            "aria-hidden": "true",
+                            "class": "icon"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "path",
+                              "attrs": {
+                                "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "polyline",
+                              "attrs": {
+                                "points": "7 10 12 15 17 10"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "line",
+                              "attrs": {
+                                "x1": "12",
+                                "x2": "12",
+                                "y1": "15",
+                                "y2": "3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "中文简历 (PDF)"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/resume/Hongkang_Chu_CV_EN.pdf",
+                        "download": "Hongkang_Chu_CV_EN.pdf",
+                        "class": "button button--download",
+                        "aria-label": "Download Hongkang Chu English CV PDF",
+                        "lang": "en"
+                      },
+                      "children": [
+                        {
+                          "kind": "element",
+                          "tag": "svg",
+                          "attrs": {
+                            "viewBox": "0 0 24 24",
+                            "width": "16",
+                            "height": "16",
+                            "fill": "none",
+                            "stroke": "currentColor",
+                            "stroke-width": "2",
+                            "stroke-linecap": "round",
+                            "stroke-linejoin": "round",
+                            "aria-hidden": "true",
+                            "class": "icon"
+                          },
+                          "children": [
+                            {
+                              "kind": "element",
+                              "tag": "path",
+                              "attrs": {
+                                "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "polyline",
+                              "attrs": {
+                                "points": "7 10 12 15 17 10"
+                              },
+                              "children": []
+                            },
+                            {
+                              "kind": "element",
+                              "tag": "line",
+                              "attrs": {
+                                "x1": "12",
+                                "x2": "12",
+                                "y1": "15",
+                                "y2": "3"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "kind": "text",
+                              "text": "English CV (PDF)"
                             }
                           ]
                         }
