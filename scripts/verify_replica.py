@@ -52,6 +52,23 @@ with sync_playwright() as p:
     assert page.locator('a[href="/cv"], a[href="/CV.pdf"], a[href="/resume.pdf"]').count() == 0
     for path in ['/cv','/CV.pdf','/resume.pdf','/previews/cv-1.png']:
         assert page.request.get(BASE + path).status == 404, path
+    for path, filename in [
+        ('/resume/Hongkang_Chu_CV_ZH.pdf', 'Hongkang_Chu_CV_ZH.pdf'),
+        ('/resume/Hongkang_Chu_CV_EN.pdf', 'Hongkang_Chu_CV_EN.pdf'),
+    ]:
+        pdf_res = page.request.get(BASE + path)
+        assert pdf_res.status == 200, path
+        assert 'pdf' in pdf_res.headers.get('content-type', '').lower(), (path, pdf_res.headers)
+        assert pdf_res.body().startswith(b'%PDF-'), path
+    page.goto(BASE + '/', wait_until='networkidle')
+    for path, filename in [
+        ('/resume/Hongkang_Chu_CV_ZH.pdf', 'Hongkang_Chu_CV_ZH.pdf'),
+        ('/resume/Hongkang_Chu_CV_EN.pdf', 'Hongkang_Chu_CV_EN.pdf'),
+    ]:
+        link = page.locator(f'.hero__links a[href="{path}"][download="{filename}"]')
+        expect(link).to_be_visible()
+        footer_link = page.locator(f'.profile-card__links a[href="{path}"][download="{filename}"]')
+        expect(footer_link).to_be_visible()
     page.goto(BASE + '/', wait_until='networkidle')
     figure = page.locator('#selected-trace .frame')
     figure.click()

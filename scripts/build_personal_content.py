@@ -1,7 +1,8 @@
 """Build public site data and documents from the reviewed public profile.
 
-Only public_profile.json feeds these artifacts. Private application materials
-and their CV are intentionally not copied into the website.
+Only public_profile.json feeds these artifacts, including the reviewed public
+Chinese and English resume PDF links. Targeted application materials and source
+files remain outside the website.
 """
 from __future__ import annotations
 
@@ -41,6 +42,9 @@ ICONS = {
     'cap': [('path', {'d': 'M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'}),
             ('path', {'d': 'M22 10v6'}), ('path', {'d': 'M6 12.5V16a6 3 0 0 0 12 0v-3.5'})],
     'arrow': [('path', {'d': 'M5 12h14'}), ('path', {'d': 'm12 5 7 7-7 7'})],
+    'download': [('path', {'d': 'M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'}),
+                 ('polyline', {'points': '7 10 12 15 17 10'}),
+                 ('line', {'x1': '12', 'x2': '12', 'y1': '15', 'y2': '3'})],
 }
 
 
@@ -349,10 +353,23 @@ def button(icon_name: str, label: str, url: str) -> dict:
     return el('a', icon(icon_name), el('span', label), href=url, cls='button', **attrs)
 
 
+def download_button(item: dict) -> dict:
+    attrs = {
+        'href': item['url'],
+        'download': item['filename'],
+        'cls': 'button button--download',
+        'aria_label': item['aria_label'],
+    }
+    if item.get('lang'):
+        attrs['lang'] = item['lang']
+    return el('a', icon('download'), el('span', item['label']), **attrs)
+
+
 def contact_links(data: dict, cls: str) -> dict:
+    resumes = [download_button(item) for item in data.get('resumes', [])]
     return el('div', button('mail', 'Email', 'mailto:' + data['email']), button('github', 'GitHub', data['github']),
               button('book', 'OpenReview', data['openreview']), button('cap', 'UCAS', 'https://english.ucas.ac.cn/'),
-              cls='buttons ' + cls)
+              *resumes, cls='buttons ' + cls)
 
 
 def site(data: dict) -> dict:
@@ -535,7 +552,7 @@ def main() -> None:
     if args.documents:
         build_documents(data)
     (ROOT / 'backend/content/reference.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n')
-    print('Built personal website content without a CV section or document downloads.')
+    print('Built personal website content with public Chinese and English resume PDF downloads.')
 
 
 if __name__ == '__main__':

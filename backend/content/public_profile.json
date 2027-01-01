@@ -6,6 +6,24 @@
   "email": "chuhongkang25@mails.ucas.ac.cn",
   "github": "https://github.com/MVChem",
   "openreview": "https://openreview.net/profile?id=~Hongkang_Chu2",
+  "resumes": [
+    {
+      "id": "resume-zh",
+      "label": "中文简历 (PDF)",
+      "lang": "zh-CN",
+      "url": "/resume/Hongkang_Chu_CV_ZH.pdf",
+      "filename": "Hongkang_Chu_CV_ZH.pdf",
+      "aria_label": "下载储红康中文简历 PDF"
+    },
+    {
+      "id": "resume-en",
+      "label": "English CV (PDF)",
+      "lang": "en",
+      "url": "/resume/Hongkang_Chu_CV_EN.pdf",
+      "filename": "Hongkang_Chu_CV_EN.pdf",
+      "aria_label": "Download Hongkang Chu English CV PDF"
+    }
+  ],
   "interests": "Embodied AI; multimodal agents; video understanding; synthetic media forensics; MRI and MRSI",
   "intro": "I study how agents use what they see to decide what to do next. I work with first-person video, build virtual towns for navigation, and teach robot arms to grasp objects and type. I also work on medical imaging and synthetic media detection.",
   "education": [

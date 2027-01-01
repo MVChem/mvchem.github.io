@@ -174,12 +174,15 @@ button { font: inherit; }
   display: inline-flex; align-items: center; gap: 7px;
   height: 36px; padding: 0 15px; border: 1px solid var(--line-strong); border-radius: 999px;
   background: var(--surface); color: var(--ink); cursor: pointer;
-  font-size: 14px; font-weight: 500; text-decoration: none;
+  font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap;
   transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
 }
 .button .icon { color: var(--ink-3); transition: color 150ms ease; }
 .button:hover { border-color: var(--accent-2); background: var(--accent-soft); color: var(--accent); }
 .button:hover .icon { color: currentColor; }
+.button--download { border-color: var(--blue-line); background: var(--blue-bg); color: var(--blue); }
+.button--download .icon { color: currentColor; }
+.button--download:hover { border-color: var(--accent); background: var(--accent); color: var(--surface); }
 
 /* Figures: every preview sits whole in the same 2:1 frame. */
 .frame {

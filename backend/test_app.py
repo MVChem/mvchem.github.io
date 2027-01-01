@@ -127,6 +127,22 @@ class PortfolioTests(unittest.TestCase):
         self.assertNotIn('/CV.pdf', REFERENCE.profile.model_dump_json())
         self.assertFalse((public / 'downloads/MDLE-V8.pptx').exists())
         self.assertFalse((public / 'img/simg-8f5a877c.webp').exists())
+        resumes = {
+            '/resume/Hongkang_Chu_CV_ZH.pdf': ('Hongkang_Chu_CV_ZH.pdf', '中文简历 (PDF)'),
+            '/resume/Hongkang_Chu_CV_EN.pdf': ('Hongkang_Chu_CV_EN.pdf', 'English CV (PDF)'),
+        }
+        resume_dir = public / 'resume'
+        self.assertEqual({p.name for p in resume_dir.iterdir()}, {name for name, _ in resumes.values()})
+        for url, (filename, label) in resumes.items():
+            pdf = public / url.lstrip('/')
+            self.assertTrue(pdf.is_file(), url)
+            self.assertTrue(pdf.read_bytes().startswith(b'%PDF-'), url)
+        for scope in (REFERENCE.pages['/'], REFERENCE.pages['/about'], REFERENCE.profile):
+            anchors = {n.attrs.get('href'): n for n in elements(scope) if n.tag == 'a' and 'download' in n.attrs}
+            for url, (filename, label) in resumes.items():
+                self.assertIn(url, anchors)
+                self.assertEqual(anchors[url].attrs['download'], filename)
+                self.assertIn(label, anchors[url].model_dump_json())
 
     def test_export_matches_api_and_serves_direct_routes(self):
         with TemporaryDirectory() as temp:

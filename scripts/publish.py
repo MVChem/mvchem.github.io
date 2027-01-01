@@ -60,6 +60,19 @@ def validate_build() -> None:
     for removed in ('cv', 'CV.pdf', 'resume.pdf', 'previews/cv-1.png', 'previews/cv-2.png', 'previews/resume-1.png'):
         if (DIST / removed).exists():
             raise PublishError('Build contains a removed CV/Resume page or download.')
+    for resume_file, marker in (
+        ('resume/Hongkang_Chu_CV_ZH.pdf', '储红康'),
+        ('resume/Hongkang_Chu_CV_EN.pdf', 'Hongkang Chu'),
+    ):
+        pdf = DIST / resume_file
+        if not pdf.is_file() or not pdf.read_bytes().startswith(b'%PDF-'):
+            raise PublishError(f'Build is missing public resume PDF: {resume_file}')
+        extracted = subprocess.run(['pdftotext', str(pdf), '-'], capture_output=True, text=True)
+        if extracted.returncode or marker not in extracted.stdout or 'Hongkang Chu' not in extracted.stdout:
+            raise PublishError(f'Public resume PDF failed identity check: {resume_file}')
+    for extra in (DIST / 'resume').iterdir():
+        if extra.suffix != '.pdf':
+            raise PublishError('Only compiled PDF resumes may be published under /resume/.')
     for name in ('medworld-jepa.pdf', 'videoaudience.pdf'):
         if any(DIST.rglob(name)):
             raise PublishError('Private manuscripts must stay outside the site.')

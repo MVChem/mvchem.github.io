@@ -12,7 +12,7 @@
 - [Projects](https://chuhongkang.com/projects/) 按具身智能、视觉与医学 AI、论文分组，沿用双栏卡片。首页精选 Ego2Agent、SO-ARM101、MedWorld-JEPA 和 VideoAudience。
 - [具身实验页](https://chuhongkang.com/projects/embodied/) 展示 Ego2Agent 的四次固定画面回放、SO-ARM101 真机与仿真、空间记忆任务示意图和键盘输入回放。项目简介和实验文字来自 `backend/content/public_profile.json`，素材在 `frontend/public/experiments/`。导航实验按无反馈、里程计、碰撞、两者都有的顺序读取四次决策，访客切换反馈即可对比。页面提供城镇漫游、教堂、航拍三段实景渲染和教堂模型图。两组机械臂实验各有真机与仿真回放，所有视频均按需播放。
 - Vertebrae Study：`/projects/vertebrae/` 的椎骨分割研究展示，副标题为 SuPreM vertebrae segmentation and postprocessing。包含两例官方CT的前后对比、改动定位、窗宽窗位、标签筛选、真实3D曲面和逐椎骨统计。任务来源注明 JHU 的 Zongwei Zhou 实验室和 SuPreM / AbdomenAtlasDemo；明确区分后处理改动与准确率评价。旧 `/demo/` 链接自动跳转到新地址，保留查询参数和锚点。
-- CV / Resume：按本人要求从导航、页面、下载和公开 API 数据中移除。原本站 PDF 与预览仅保留在本地 `artifacts/documents/`，不会发布。
+- 中文 / 英文简历下载：按本人 2027-01-01 最新要求，在首页顶部和全站页脚的资料栏提供两个公开 PDF 下载入口（`/resume/Hongkang_Chu_CV_ZH.pdf` 与 `/resume/Hongkang_Chu_CV_EN.pdf`），取代此前移除简历下载的要求。LaTeX / Word 源文件、定向求职材料与旧版 `/cv` 页面仍不发布。
 - Teaching / Personal：暂无本人确认的内容，不出现在导航；旧网址保留空状态。
 
 顶栏导航固定在页面上方，手机上收为菜单。导航支持手机菜单、Escape 关闭、历史返回和论文锚点（研究经历中的论文标签跳到 Publications 对应条目）。页面使用 React + TypeScript + Vite；FastAPI 的 `/api/reference.json` 提供经过 Pydantic 验证的内容数据。前端使用根据内容生成的版本号读取 API，防止更新后继续显示旧的缓存标签。兼容入口 `/api/site.json` 返回同一份本人内容，旧的演示数据不再发布。
@@ -146,4 +146,4 @@ npm --prefix frontend run build
 .venv/bin/python scripts/verify_replica.py http://127.0.0.1:5178
 ```
 
-浏览器检查默认使用 `/usr/bin/google-chrome`，可用环境变量 `CHROME_BIN` 指定其他 Chrome / Chromium，覆盖四个导航栏目和两个旧链接、320–1440 像素的八种宽度、图片大图查看、手机菜单与历史返回，并确认 CV 栏目和下载已移除。截图和结果输出到 `artifacts/`。后端检查另核对公开数据、本人头像及移除的文档地址。
+浏览器检查默认使用 `/usr/bin/google-chrome`，可用环境变量 `CHROME_BIN` 指定其他 Chrome / Chromium，覆盖四个导航栏目和两个旧链接、320–1440 像素的八种宽度、图片大图查看、手机菜单、中英文简历 PDF 下载与历史返回，并确认旧版 `/cv` 栏目和未公开文档未发布。截图和结果输出到 `artifacts/`。后端检查另核对公开数据、本人头像及移除的文档地址。
