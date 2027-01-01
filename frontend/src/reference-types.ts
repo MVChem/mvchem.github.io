@@ -4,7 +4,6 @@ export type RichNode = TextNode | ElementNode
 export interface ReferenceSite {
   source: string; captured_at: string; name: string; institution: string
   profile: ElementNode
-  navigation: { label: string; path: string }[]
   pages: Record<string, ElementNode>
   documents: Partial<Record<'cv' | 'resume', ElementNode>>
 }

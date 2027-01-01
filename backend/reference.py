@@ -44,23 +44,23 @@ class ElementNode(ContentModel):
         return attrs
 
 
-class NavigationItem(ContentModel):
-    label: str
-    path: str
-
-
 class ReferenceSite(ContentModel):
     source: str
     captured_at: str
     name: str
     institution: str
     profile: ElementNode
-    navigation: list[NavigationItem]
     pages: dict[str, ElementNode]
     documents: dict[Literal['cv', 'resume'], ElementNode]
 
 
 CONTENT_FILE = Path(__file__).parent / 'content' / 'reference.json'
-ROUTE_REDIRECTS = {'/demo': '/projects/vertebrae/'}
+ROUTE_REDIRECTS = {
+    '/demo': '/projects/vertebrae/',
+    '/about': '/',
+    '/researches': '/#research',
+    '/publications': '/#publications',
+    '/projects': '/#projects',
+}
 CONTENT_VERSION = hashlib.sha256(CONTENT_FILE.read_bytes()).hexdigest()[:16]
 REFERENCE = ReferenceSite.model_validate(json.loads(CONTENT_FILE.read_text(encoding='utf-8')))

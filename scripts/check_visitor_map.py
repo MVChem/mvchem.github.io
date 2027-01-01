@@ -89,7 +89,7 @@ def main() -> None:
         page.set_viewport_size({'width': 1440, 'height': 1000})
         page.reload(wait_until='networkidle')
         expect(page.get_by_role('button', name='Retry live map')).to_be_visible()
-        page.locator('.nav__link[href="/researches"]').click()
+        page.locator('a[href="/projects/embodied/"]').first.click()
         expect(page.locator('.site-visitors')).to_have_count(0)
         count = len(requests)
         page.clock.fast_forward(60000)

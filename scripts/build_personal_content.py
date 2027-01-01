@@ -6,7 +6,6 @@ files remain outside the website.
 """
 from __future__ import annotations
 
-import copy
 import argparse
 import json
 from pathlib import Path
@@ -170,17 +169,16 @@ def figure(data: dict, title: str, cls: str, *, url: str = '', zoom_link: dict |
               aria_label='Enlarge figure: ' + title, **extra)
 
 
-def publication(paper: dict, prefix: str = '', summary: bool = False) -> dict:
+def publication(paper: dict) -> dict:
     url = paper['links'][0]['url']
     venue = [el('span', paper['citation'], cls='pub__venue-name'), status(paper)]
     if paper.get('show_role', True) and paper['role'] in ('First Author', 'Co-first Author'):
         venue.append(el('span', paper['role'].replace(' Author', ' author'), cls='role'))
     body = [el('h3', external(paper['title'], url), cls='pub__title'), authors(paper),
-            el('p', *venue, cls='pub__venue'), links(paper)]
-    if summary:
-        body.append(el('details', el('summary', 'Summary'), el('p', paper['summary']), cls='pub__summary'))
+            el('p', *venue, cls='pub__venue'), links(paper),
+            el('details', el('summary', 'Summary'), el('p', paper['summary']), cls='pub__summary')]
     return el('li', figure(paper['preview'], paper['title'], 'pub__figure', zoom_link=paper['links'][0]),
-              el('div', *body, cls='pub__body'), cls='pub', id=prefix + paper['id'])
+              el('div', *body, cls='pub__body'), cls='pub', id=paper['id'])
 
 
 def card(item: dict, meta: str = '', badge: dict | None = None) -> dict:
@@ -202,11 +200,6 @@ def card(item: dict, meta: str = '', badge: dict | None = None) -> dict:
         cls='card', id=item['id'])
 
 
-def paper_card(paper: dict) -> dict:
-    meta = paper['venue'] + (' · ' + paper['role'] if paper.get('show_role', True) else '')
-    return card(paper, meta, status(paper))
-
-
 def section(title: str, id: str, *children: dict, more: tuple[str, str] | None = None) -> dict:
     head = [el('h2', title, cls='section__title', id=id + '-title')]
     if more:
@@ -215,8 +208,18 @@ def section(title: str, id: str, *children: dict, more: tuple[str, str] | None =
               cls='section', id=id, aria_labelledby=id + '-title')
 
 
+def subsection(title: str, id: str, *children: dict, more: tuple[str, str] | None = None) -> dict:
+    head = [el('h3', title, cls='subsection__title', id=id + '-title')]
+    if more:
+        head.append(el('a', more[0], icon('arrow'), href=more[1], cls='section__more'))
+    return el('div', el('div', *head, cls='subsection__head'), *children, cls='subsection', id=id)
+
+
 def page(title: str, intro: str, *children: dict, kind: str) -> dict:
-    return el('main', el('header', el('h1', title, cls='page-head__title'), el('p', intro, cls='page-head__intro'),
+    return el('main', el('header',
+                         el('a', '← Hongkang Chu', href='/', cls='page-back'),
+                         el('h1', title, cls='page-head__title'),
+                         el('p', intro, cls='page-head__intro'),
                          cls='page-head'), *children, id='main', cls='page page--' + kind)
 
 
@@ -290,7 +293,7 @@ def embodied_page(studies: list[dict]) -> dict:
     return page('Embodied AI', 'First-person navigation, spatial memory and robot manipulation.',
                 el('div', *shortcuts, cls='chips experiment-links', aria_label='Experiments'),
                 *(experiment(item) for item in studies),
-                el('a', '← All projects', href='/projects/#embodied-ai', cls='experiment-back'),
+                el('a', '← Back to projects', href='/#embodied-ai', cls='experiment-back'),
                 kind='embodied')
 
 
@@ -298,25 +301,23 @@ def work_link(item: dict, cls: str = '') -> dict:
     if item.get('links') and item['links'][0].get('kind') == 'repository':
         repo = item['links'][0]
         return external(f"{short(item)} · {repo['label']}", repo['url'], cls)
-    path = ('/publications#' if 'authors' in item else '/projects#') + item['id']
-    return el('a', short(item), href=path, **({'cls': cls} if cls else {}))
+    return el('a', short(item), href='#' + item['id'], **({'cls': cls} if cls else {}))
 
 
-def experience(item: dict, works: dict, compact: bool = False) -> dict:
+def experience(item: dict, works: dict) -> dict:
     body = [el('img', src=item['logo'], alt='', width='36', height='36', loading='lazy', decoding='async',
                cls='timeline__logo'),
             el('div', el('h3', item['institution'], cls='timeline__title'),
                el('p', item['role'], el('span', item['dates'], cls='timeline__dates'), cls='timeline__meta'),
                cls='timeline__head'),
             el('p', item['description'], cls='timeline__text')]
-    if not compact and item['bullets']:
+    if item['bullets']:
         body.append(el('ul', *(el('li', x) for x in item['bullets']), cls='timeline__list'))
     if item['work_ids']:
         work_items = [works[work_id] for work_id in item['work_ids']]
         body.append(el('div', *(work_link(work, 'chip chip--quiet')
                                 for work in work_items), cls='chips'))
-    return el('li', *body, cls='timeline__item timeline__item--institution',
-              id=item['id'] if not compact else 'home-' + item['id'])
+    return el('li', *body, cls='timeline__item timeline__item--institution', id=item['id'])
 
 
 def education(item: dict) -> dict:
@@ -379,7 +380,6 @@ def site(data: dict) -> dict:
     other_projects = [item for item in projects if 'study' not in item]
     everything = data['papers'] + projects + [VERTEBRAE]
     works = {work['id']: work for work in everything}
-    featured = [works[key] for key in ('ego2agent', 'so-arm101', 'medworld-jepa', 'videoaudience')]
     topics = [t.strip() for t in data['interests'].split(';')]
     hero = el('section',
         el('div', el('img', src=data['portrait'], alt=data['name'], width='1448', height='1086',
@@ -390,11 +390,11 @@ def site(data: dict) -> dict:
             el('p', data['intro'], cls='hero__bio'),
             el('p', 'I worked with researchers at Zhejiang University on synthetic image and video detection and '
                     'collaborate remotely with UIUC on medical AI.', cls='hero__bio'),
-            el('ul', *(el('li', el('a', t, href='/projects/#embodied-ai') if t == 'Embodied AI' else t[0].upper() + t[1:],
+            el('ul', *(el('li', el('a', t, href='#embodied-ai') if t == 'Embodied AI' else t[0].upper() + t[1:],
                           cls='tag tag--' + TOPIC_TONES[i % 4]) for i, t in enumerate(topics)),
                cls='tags hero__topics', aria_label='Research interests'),
             contact_links(data, 'hero__links'), cls='hero__text'),
-        cls='hero', aria_label='Introduction')
+        cls='hero', id='about', aria_label='Introduction')
     news_records = [
         ('2026-12', 'Dec 2026', work_link(papers['medcaseagent']), ' and ', work_link(papers['trace']),
          ' were accepted to ', el('strong', 'ICLR 2027'), '.'),
@@ -411,47 +411,28 @@ def site(data: dict) -> dict:
                       for date, label, *content in news_records), cls='news')
     home = el('main', hero,
         section('News', 'news', news),
-        section('Selected Projects', 'selected-projects', el('div', *(card(x) for x in featured), cls='cards'),
-                more=('All projects', '/projects')),
-        section('Publications', 'selected-publications',
-                el('ol', *(publication(p, 'selected-') for p in data['papers']), cls='pubs'),
-                more=('Summaries', '/publications')),
-        section('Experience', 'experience', el('ol', *(experience(x, works, compact=True) for x in data['experiences']),
-                                                   cls='timeline timeline--compact'), more=('Details', '/researches')),
+        section('Research', 'research', el('div', *(area(k, everything) for k in AREAS), cls='areas', id='areas')),
+        section('Experience', 'experience', el('ol', *(experience(x, works) for x in data['experiences']), cls='timeline')),
+        section('Education', 'education', el('ol', *(education(x) for x in data['education']), cls='timeline')),
+        section('Publications', 'publications',
+                el('p', 'Click a figure to view it full size. My name is shown in bold.', cls='section__note'),
+                el('ol', *(publication(p) for p in data['papers']), cls='pubs')),
+        section('Projects', 'projects',
+                subsection('Embodied AI', 'embodied-ai', el('div', *(card(x) for x in studies), cls='cards'),
+                           more=('Experiments', '/projects/embodied/')),
+                subsection('Vision and medical AI', 'vision', el('div', *(card(x) for x in other_projects),
+                           card(VERTEBRAE, VERTEBRAE['meta'], el('span', 'Interactive', cls='status status--preprint')),
+                           cls='cards'))),
         id='main', cls='page page--home')
-    years = sorted({p['year'] for p in data['papers']}, reverse=True)
     pages = {
-        '/': home, '/about': copy.deepcopy(home),
-        '/researches': page('Research',
-            'I study how agents use visual evidence to navigate, manipulate objects and interpret video. '
-            'I also work on media forensics and medical imaging.',
-            section('Research Areas', 'areas', el('div', *(area(k, everything) for k in AREAS), cls='areas')),
-            section('Experience', 'experience', el('ol', *(experience(x, works) for x in data['experiences']), cls='timeline')),
-            section('Education', 'education', el('ol', *(education(x) for x in data['education']), cls='timeline')),
-            kind='research'),
-        '/publications': page('Publications', 'Click a figure to view it full size. My name is shown in bold.',
-            *(section(year, 'year-' + year, el('ol', *(publication(p, summary=True) for p in data['papers'] if p['year'] == year),
-                                              cls='pubs')) for year in years),
-            kind='publications'),
-        '/projects': page('Projects', 'Robotics experiments, visual learning and interactive studies.',
-            section('Embodied AI', 'embodied-ai', el('div', *(card(x) for x in studies), cls='cards'),
-                    more=('Experiments', '/projects/embodied/')),
-            section('Vision and medical AI', 'vision', el('div', *(card(x) for x in other_projects),
-                    card(VERTEBRAE, VERTEBRAE['meta'], el('span', 'Interactive', cls='status status--preprint')),
-                    cls='cards')),
-            section('Selected papers', 'project-papers', el('div',
-                    *(paper_card(papers[key]) for key in ('medcaseagent', 'trace', 'clueaegis', 'ismrm-2026')),
-                    cls='cards'), more=('All publications', '/publications')),
-            kind='projects'),
+        '/': home,
         '/projects/embodied': embodied_page(studies),
         '/projects/vertebrae': page('Vertebrae Study', 'SuPreM vertebrae segmentation and postprocessing.', kind='vertebrae'),
         '/teaching': page('Teaching', 'Teaching information will be added here.', kind='teaching'),
         '/talks': page('Personal', 'More about me soon.', kind='personal'),
     }
-    return {'source': 'https://chuhongkang.com/', 'captured_at': '2026-12-24', 'name': data['name'],
+    return {'source': 'https://chuhongkang.com/', 'captured_at': '2027-01-01', 'name': data['name'],
         'institution': data['institution'], 'profile': profile_card(data),
-        'navigation': [{'label': label, 'path': path} for label, path in [('About', '/about'), ('Research', '/researches'),
-            ('Publications', '/publications'), ('Projects', '/projects')]],
         'pages': pages, 'documents': {}}
 
 

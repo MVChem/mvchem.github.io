@@ -6,16 +6,13 @@
 
 ## 页面和交互
 
-- About：本人介绍、研究方向、新闻、精选项目、全部论文和简要研究经历。
-- Research：六个研究方向卡片（具身智能、MR 成像与波谱、合成媒体检测、多模态与医学 AI、蛋白质语言模型、视频理解与三维视觉），以及中科院 / 国科大、浙大合作、UIUC 远程研究实习和本科研究经历的时间线和教育经历。
-- Publications：按年份分组，2027 年列出 ICLR 录用的 MedCaseAgent 和 TRACE。其余论文包括 MRM 投稿、ClueAegis、MRL、赵传文一作的 JPCL、ISMRM 2026 录用摘要 和本科 IJMS 论文。每篇保留完整作者顺序和状态，可展开 Summary。
-- [Projects](https://chuhongkang.com/projects/) 按具身智能、视觉与医学 AI、论文分组，沿用双栏卡片。首页精选 Ego2Agent、SO-ARM101、MedWorld-JEPA 和 VideoAudience。
+- 首页（`/`）：采用单页自然文档流，不再设顶部 About / Research / Publications / Projects 导航栏或手机菜单，访客向下滚动即可依次浏览个人介绍、新闻、研究方向、研究经历、教育背景、全部论文（可展开 Summary、点击配图放大）和全部项目（具身智能、视觉与医学 AI 双栏卡片）。旧链接 `/about`、`/researches`、`/publications`、`/projects` 通过轻量跳转指向首页对应锚点并保留查询参数与锚点。
 - [具身实验页](https://chuhongkang.com/projects/embodied/) 展示 Ego2Agent 的四次固定画面回放、SO-ARM101 真机与仿真、空间记忆任务示意图和键盘输入回放。项目简介和实验文字来自 `backend/content/public_profile.json`，素材在 `frontend/public/experiments/`。导航实验按无反馈、里程计、碰撞、两者都有的顺序读取四次决策，访客切换反馈即可对比。页面提供城镇漫游、教堂、航拍三段实景渲染和教堂模型图。两组机械臂实验各有真机与仿真回放，所有视频均按需播放。
 - Vertebrae Study：`/projects/vertebrae/` 的椎骨分割研究展示，副标题为 SuPreM vertebrae segmentation and postprocessing。包含两例官方CT的前后对比、改动定位、窗宽窗位、标签筛选、真实3D曲面和逐椎骨统计。任务来源注明 JHU 的 Zongwei Zhou 实验室和 SuPreM / AbdomenAtlasDemo；明确区分后处理改动与准确率评价。旧 `/demo/` 链接自动跳转到新地址，保留查询参数和锚点。
 - 中文 / 英文简历下载：按本人 2027-01-01 最新要求，在首页顶部和全站页脚的资料栏提供两个公开 PDF 下载入口（`/resume/Hongkang_Chu_CV_ZH.pdf` 与 `/resume/Hongkang_Chu_CV_EN.pdf`），取代此前移除简历下载的要求。LaTeX / Word 源文件、定向求职材料与旧版 `/cv` 页面仍不发布。
 - Teaching / Personal：暂无本人确认的内容，不出现在导航；旧网址保留空状态。
 
-顶栏导航固定在页面上方，手机上收为菜单。导航支持手机菜单、Escape 关闭、历史返回和论文锚点（研究经历中的论文标签跳到 Publications 对应条目）。页面使用 React + TypeScript + Vite；FastAPI 的 `/api/reference.json` 提供经过 Pydantic 验证的内容数据。前端使用根据内容生成的版本号读取 API，防止更新后继续显示旧的缓存标签。兼容入口 `/api/site.json` 返回同一份本人内容，旧的演示数据不再发布。
+页面不设固定顶栏或手机抽屉菜单，保留站内锚点跳转（新闻、研究方向和研究经历中的论文与项目标签直接定位到首页对应条目）、图片大图查看（Escape 关闭）和独立项目页的历史返回。页面使用 React + TypeScript + Vite；FastAPI 的 `/api/reference.json` 提供经过 Pydantic 验证的内容数据。前端使用根据内容生成的版本号读取 API，防止更新后继续显示旧的缓存标签。兼容入口 `/api/site.json` 返回同一份本人内容，旧的演示数据不再发布。
 
 2026 年 12 月更新了 MedCaseAgent（一作）和 TRACE（二作）的 ICLR 2027 录用信息。首页新闻中的论文名分别链接到 Publications 的对应条目。MedCaseAgent 以 OpenReview 为主链接，保留 arXiv 与公开 PDF，TRACE 保留 OpenReview、arXiv 和 Figure 2 链接。旧 MDLE 演示附件仍不进入网站发布目录。
 
@@ -46,7 +43,7 @@
 
 脚本把下载缓存到 `.runtime/paper-previews/`（不进 Git），将 WebP 输出到 `frontend/public/papers/`。所有预览图保留完整图和原始比例（长边最多 1800px），不再补白至 800×500。若要换成本人提供的图，直接放入 `frontend/public/papers/<id>.webp`（任意比例）并把 `preview` 改成 `src` 形式即可。
 
-首页的 Selected Projects 和 Projects 页展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。点击图片可查看大图。项目标题、卡片和大图中的 `GitHub (private)` 链接，以及 Research 和 Experience 中的同名项目，均在新标签页打开对应的私有仓库首页。访客需登录有权限的 GitHub 账号才能访问。网站不托管或直接链接这两份稿件。
+首页的 Projects 栏目展示项目完整论文标题，以及 VideoAudience Figure 1 和 MedWorld-JEPA Figure 2。点击图片可查看大图。项目标题、卡片和大图中的 `GitHub (private)` 链接，以及 Research 和 Experience 中的同名项目，均在新标签页打开对应的私有仓库首页。访客需登录有权限的 GitHub 账号才能访问。网站不托管或直接链接这两份稿件。
 
 Projects 中 Vertebrae Study 的预览图 `frontend/public/figures/vertebrae-study.webp` 截自线上 `/projects/vertebrae/` 的 Before/After 矢状面视图（2× 截图，裁成 16:10）；该图在图框中铺满显示（`fit: cover`）。
 
@@ -106,7 +103,7 @@ npm --prefix frontend run build
 
 ## 内容和文件
 
-- `frontend/src/App.tsx`：导航、路由、手机菜单、带版本号的内容读取。
+- `frontend/src/App.tsx`：路由、旧链接跳转、大图查看与带版本号的内容读取。
 - `frontend/src/components/ReferenceDocument.tsx`：把经过验证的页面数据渲染为 React 元素。
 - `frontend/src/components/Lightbox.tsx`：论文和项目图片的大图查看。
 - `frontend/src/site.css`：全站样式（颜色取自论文配图色板：蓝 #4B91C6、粉 #B94C71、绿 #40854C、紫 #7A5BA6），含深色模式。
@@ -121,9 +118,9 @@ npm --prefix frontend run build
 
 ## 主页访问统计（2026-10-09）
 
-主页和 About 页底部接入 MapMyVisitors 的官方图片组件，显示真实访客地图和累计 pageviews；使用 eager 图片加载，打开主页就发起统计请求，不需要滚动到底部。统计入口为 [chuhongkang.com 的访客统计](https://mapmyvisitors.com/web/1c8re)。第三方图片加载期间或失败时，显示随本站发布的真实地图快照，并标明快照日期；快照不是实时统计，也不能记录第三方连接失败时的访客。实时图片请求八秒超时后自动重试，最多两次；提供手动重试并在网络恢复时重连。迟到的成功响应也能恢复实时地图，离开页面会清理重试计时器。
+主页底部接入 MapMyVisitors 的官方图片组件，显示真实访客地图和累计 pageviews；使用 eager 图片加载，打开主页就发起统计请求，不需要滚动到底部。统计入口为 [chuhongkang.com 的访客统计](https://mapmyvisitors.com/web/1c8re)。第三方图片加载期间或失败时，显示随本站发布的真实地图快照，并标明快照日期；快照不是实时统计，也不能记录第三方连接失败时的访客。实时图片请求八秒超时后自动重试，最多两次；提供手动重试并在网络恢复时重连。迟到的成功响应也能恢复实时地图，离开页面会清理重试计时器。
 
-组件在 `frontend/src/components/VisitorMap.tsx`，样式在同目录的 `visitor-map.css`。公开 widget key 属于 `https://chuhongkang.com/`，不能替换成其他人的代码。此方案由浏览器直接请求 MapMyVisitors，不依赖额外服务器；统计按该服务的 pageview 定义累计，从接入开始，初期数据包含接入检查。当前仅统计主页及 About 页，不代表所有子页面的总访问量，也不能用于确定访问者身份。所在地是基于 IP 的近似位置，VPN/代理可能影响结果。
+组件在 `frontend/src/components/VisitorMap.tsx`，样式在同目录的 `visitor-map.css`。公开 widget key 属于 `https://chuhongkang.com/`，不能替换成其他人的代码。此方案由浏览器直接请求 MapMyVisitors，不依赖额外服务器；统计按该服务的 pageview 定义累计，从接入开始，初期数据包含接入检查。当前仅统计主页，不代表所有子页面的总访问量，也不能用于确定访问者身份。所在地是基于 IP 的近似位置，VPN/代理可能影响结果。
 
 账号按用户指示使用 UCAS 校邮箱。登录凭据只保存在本机 `~/.local/share/mapmyvisitors/account.json`，目录权限 `0700`，文件权限 `0600`；不进入 Git、构建或网页。可用该邮箱在官网重置密码。`.runtime/` 中的接入会话也是私有数据，已加入 Git 忽略。
 
@@ -146,4 +143,4 @@ npm --prefix frontend run build
 .venv/bin/python scripts/verify_replica.py http://127.0.0.1:5178
 ```
 
-浏览器检查默认使用 `/usr/bin/google-chrome`，可用环境变量 `CHROME_BIN` 指定其他 Chrome / Chromium，覆盖四个导航栏目和两个旧链接、320–1440 像素的八种宽度、图片大图查看、手机菜单、中英文简历 PDF 下载与历史返回，并确认旧版 `/cv` 栏目和未公开文档未发布。截图和结果输出到 `artifacts/`。后端检查另核对公开数据、本人头像及移除的文档地址。
+浏览器检查默认使用 `/usr/bin/google-chrome`，可用环境变量 `CHROME_BIN` 指定其他 Chrome / Chromium，覆盖单页首页、独立实验页与两个旧占位页、旧栏目链接轻量跳转、320–1440 像素的八种宽度、图片大图查看、中英文简历 PDF 下载与历史返回，并确认旧版 `/cv` 栏目和未公开文档未发布。截图和结果输出到 `artifacts/`。后端检查另核对公开数据、本人头像及移除的文档地址。

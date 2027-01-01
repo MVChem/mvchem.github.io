@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def create_app(dist_dir: Path | None = None) -> FastAPI:
-    application = FastAPI(title="Hongkang Chu Academic Homepage", version="1.1.0")
+    application = FastAPI(title="Hongkang Chu Academic Homepage", version="1.2.0")
     application.add_middleware(GZipMiddleware, minimum_size=1000)
     frontend = (dist_dir if dist_dir is not None else ROOT / "frontend" / "dist").resolve()
 
@@ -45,8 +45,9 @@ def create_app(dist_dir: Path | None = None) -> FastAPI:
     @application.get("/{path:path}", include_in_schema=False, response_model=None)
     def frontend_file(path: str, request: Request) -> FileResponse | RedirectResponse:
         if target := ROUTE_REDIRECTS.get('/' + path.strip('/')):
+            base, sep, fragment = target.partition('#')
             query = '?' + request.url.query if request.url.query else ''
-            return RedirectResponse(target + query, status_code=308)
+            return RedirectResponse(base + query + (sep + fragment if sep else ''), status_code=308)
         candidate = (frontend / path).resolve()
         if not candidate.is_relative_to(frontend):
             raise HTTPException(status_code=404, detail="Not found")

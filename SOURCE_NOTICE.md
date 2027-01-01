@@ -2,7 +2,7 @@
 
 2026-11-23 起页面版式和样式表（`frontend/src/site.css`）为本站自行编写，不再使用此前参考的 [Chen Fang 主页](https://www.chenfangcs.com/) 样式；该参考版本保留在 Git 历史中。页面使用本项目的 React 组件和 FastAPI 内容接口。图标路径取自 [Lucide](https://lucide.dev/)（ISC 许可证）。
 
-2026-10-06 已替换为储红康（Hongkang Chu）的个人资料。头像采用本人提供的 `frontend/public/photos/chuhongkang-centered.png`；参考作者的照片、经历、研究、论文、个人生活、CV、Resume 和附件不再发布。无已核实资料的 Teaching 和 Personal 栏目不出现在导航中，旧链接保留简短空状态。
+2026-10-06 已替换为储红康（Hongkang Chu）的个人资料。头像采用本人提供的 `frontend/public/photos/chuhongkang-centered.png`；参考作者的照片、经历、研究、论文、个人生活、CV、Resume 和附件不再发布。无已核实资料的 Teaching 和 Personal 栏目不出现在首页中，旧链接保留简短空状态。
 
 公开内容的唯一编辑源为 `backend/content/public_profile.json`。网页数据由 `scripts/build_personal_content.py` 生成，不从申请用 CV 或未公开论文稿件复制内容。按本人 2027-01-01 最新要求，本站提供审核后的本人中文简历与英文简历两个公开 PDF 下载（`/resume/Hongkang_Chu_CV_ZH.pdf` 与 `/resume/Hongkang_Chu_CV_EN.pdf`）；旧版 `/cv` 栏目、预览图及本地源文件仍不发布。
 

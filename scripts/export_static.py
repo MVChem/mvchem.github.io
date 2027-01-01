@@ -16,6 +16,33 @@ from backend.reference import CONTENT_VERSION, ROUTE_REDIRECTS, ReferenceSite  #
 from backend.demo import CONTENT as DEMO_CONTENT, load_manifest
 
 
+REDIRECT_LABELS = {
+    '/demo': ('Vertebrae Study · Hongkang Chu', 'Open Vertebrae Study'),
+    '/about': ('Hongkang Chu', 'Open homepage'),
+    '/researches': ('Research · Hongkang Chu', 'Open Research'),
+    '/publications': ('Publications · Hongkang Chu', 'Open Publications'),
+    '/projects': ('Projects · Hongkang Chu', 'Open Projects'),
+}
+
+
+def redirect_html(route: str, target: str) -> str:
+    base, _, fragment = target.partition('#')
+    title, label = REDIRECT_LABELS.get(route, ('Hongkang Chu', 'Continue'))
+    if fragment:
+        hash_expr = f'(location.hash||{json.dumps("#" + fragment)})'
+    else:
+        hash_expr = 'location.hash'
+    return (
+        '<!doctype html><html lang="en"><head><meta charset="UTF-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        f'<link rel="canonical" href="https://chuhongkang.com{base}">'
+        f'<meta http-equiv="refresh" content="0;url={target}">'
+        f'<title>{title}</title>'
+        f'<script>location.replace({json.dumps(base)}+location.search+{hash_expr})</script>'
+        f'</head><body><a href="{target}">{label}</a></body></html>\n'
+    )
+
+
 def export_static(dist_dir: Path) -> Path:
     dist_dir = dist_dir.resolve()
     index = dist_dir / "index.html"
@@ -37,11 +64,11 @@ def export_static(dist_dir: Path) -> Path:
     (endpoint_file.parent / f'reference.{CONTENT_VERSION}.json').write_text(json.dumps(reference, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if DEMO_CONTENT.is_file():
         manifest = load_manifest()
-        demo_dir = endpoint_file.parent/'demo'
+        demo_dir = endpoint_file.parent / 'demo'
         demo_dir.mkdir(exist_ok=True)
         content = manifest.model_dump_json(indent=2)
-        (demo_dir/'vertebrae.json').write_text(content+'\n')
-        (demo_dir/f'vertebrae.{manifest.version}.json').write_text(content+'\n')
+        (demo_dir / 'vertebrae.json').write_text(content + '\n')
+        (demo_dir / f'vertebrae.{manifest.version}.json').write_text(content + '\n')
     for route in reference['pages']:
         if route == '/':
             continue
@@ -51,16 +78,7 @@ def export_static(dist_dir: Path) -> Path:
     for route, target in ROUTE_REDIRECTS.items():
         route_dir = dist_dir / route.strip('/')
         route_dir.mkdir(parents=True, exist_ok=True)
-        (route_dir / 'index.html').write_text(
-            '<!doctype html><html lang="en"><head><meta charset="UTF-8">'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<link rel="canonical" href="https://chuhongkang.com{target}">'
-            f'<meta http-equiv="refresh" content="0;url={target}">'
-            '<title>Vertebrae Study · Hongkang Chu</title>'
-            f'<script>location.replace({json.dumps(target)}+location.search+location.hash)</script>'
-            f'</head><body><a href="{target}">Open Vertebrae Study</a></body></html>\n',
-            encoding='utf-8',
-        )
+        (route_dir / 'index.html').write_text(redirect_html(route, target), encoding='utf-8')
     shutil.copyfile(index, dist_dir / "404.html")
     (dist_dir / ".nojekyll").touch()
     return endpoint_file
@@ -71,4 +89,4 @@ if __name__ == "__main__":
     parser.add_argument("--dist", type=Path, default=ROOT / "frontend" / "dist")
     args = parser.parse_args()
     endpoint = export_static(args.dist)
-    print(f"Exported API snapshot and locale routes to {endpoint.parent.parent}")
+    print(f"Exported API snapshot and routes to {endpoint.parent.parent}")

@@ -56,8 +56,7 @@ async function surface(page){await page.locator('.vd-surface-host canvas').waitF
     await page.getByRole('button',{name:'Visible labels'}).click();await page.getByRole('button',{name:'Hide all',exact:true}).click();await slices(page);await page.getByRole('button',{name:'Show all',exact:true}).click();await surface(page);
     await page.getByRole('button',{name:'Visible labels'}).click();await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:path.join(root,`artifacts/demo_${slug}_mobile.png`)});
     await page.locator('.vd-plane-tabs').getByRole('button',{name:'Axial',exact:true}).click();await slices(page);await page.locator('#comparison').screenshot({path:path.join(root,`artifacts/demo_${slug}_mobile_comparison.png`)});
-    await page.getByRole('link',{name:'Back to homepage',exact:true}).click();await page.locator('.profile').waitFor();
-    await page.getByRole('button',{name:'Menu',exact:true}).click();await page.getByRole('link',{name:'Projects',exact:true}).click();await page.locator('#vertebrae-study').waitFor();
+    await page.getByRole('link',{name:'Back to homepage',exact:true}).click();await page.locator('#vertebrae-study').waitFor();
     await page.getByRole('link',{name:'Open interactive study',exact:true}).click();await page.locator('.vd-metrics').waitFor();
     assert.equal(new URL(page.url()).pathname,'/projects/vertebrae/');
     await page.goto(base+'/demo/?from=legacy#method',{waitUntil:'domcontentloaded'});await page.locator('.vd-metrics').waitFor({timeout:60000});

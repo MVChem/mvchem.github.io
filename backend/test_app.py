@@ -27,68 +27,72 @@ class PortfolioTests(unittest.TestCase):
             self.assertEqual(snapshot.name, 'Hongkang Chu')
             self.assertEqual(snapshot.institution, 'UCAS')
             self.assertEqual(snapshot.documents, {})
-            self.assertTrue(all(item.path in snapshot.pages for item in snapshot.navigation))
-            self.assertEqual([item.label for item in snapshot.navigation], ['About', 'Research', 'Publications', 'Projects'])
+            self.assertIn('/', snapshot.pages)
+            self.assertIn('/projects/embodied', snapshot.pages)
             self.assertIn('/projects/vertebrae', snapshot.pages)
-            self.assertNotIn('/demo', snapshot.pages)
+            for removed in ('/about', '/researches', '/publications', '/projects', '/demo'):
+                self.assertNotIn(removed, snapshot.pages)
+                self.assertIn(removed, ROUTE_REDIRECTS)
+            home_sections = [n.attrs.get('id') for n in elements(snapshot.pages['/']) if n.tag == 'section']
+            self.assertEqual(
+                home_sections,
+                ['about', 'news', 'research', 'experience', 'education', 'publications', 'projects'],
+            )
+            self.assertFalse(any(n.tag == 'nav' for n in elements(snapshot.pages['/'])))
 
     def test_private_projects_link_to_repository_roots(self):
         repos = {
             'medworld-jepa': 'https://github.com/MVChem/cvpr_project',
             'videoaudience': 'https://github.com/MVChem/27cvpr',
         }
-        for route in ('/', '/about', '/projects', '/researches'):
-            nodes = list(elements(REFERENCE.pages[route]))
-            for project, url in repos.items():
-                with self.subTest(route=route, project=project):
-                    if route == '/researches':
-                        area = next(n for n in nodes if n.attrs.get('id') == 'areas')
-                        self.assertTrue(any(n.attrs.get('href') == url for n in elements(area)))
-                    else:
-                        card = next(n for n in nodes if n.attrs.get('id') == project)
-                        links = [n for n in elements(card) if n.tag == 'a']
-                        figure = next(n for n in links if 'data-zoom' in n.attrs)
-                        self.assertEqual(figure.attrs['data-link'], url)
-                        self.assertEqual(figure.attrs['data-link-label'], 'GitHub (private)')
-                        self.assertEqual([n.attrs['href'] for n in links if n != figure], [url, url])
-                        self.assertIn('GitHub (private)', [n.children[0].text for n in links if n != figure])
-                    self.assertFalse(any(n.attrs.get('href') == '/projects#' + project for n in nodes))
-                    for anchor in (n for n in nodes if n.attrs.get('href') == url):
-                        self.assertEqual(anchor.attrs['target'], '_blank')
-                        self.assertEqual(anchor.attrs['rel'], 'noopener noreferrer')
+        nodes = list(elements(REFERENCE.pages['/']))
+        area = next(n for n in nodes if n.attrs.get('id') == 'areas')
+        for project, url in repos.items():
+            with self.subTest(project=project):
+                self.assertTrue(any(n.attrs.get('href') == url for n in elements(area)))
+                card = next(n for n in nodes if n.attrs.get('id') == project)
+                links = [n for n in elements(card) if n.tag == 'a']
+                figure = next(n for n in links if 'data-zoom' in n.attrs)
+                self.assertEqual(figure.attrs['data-link'], url)
+                self.assertEqual(figure.attrs['data-link-label'], 'GitHub (private)')
+                self.assertEqual([n.attrs['href'] for n in links if n != figure], [url, url])
+                self.assertIn('GitHub (private)', [n.children[0].text for n in links if n != figure])
+                self.assertFalse(any(n.attrs.get('href') == '/projects#' + project for n in nodes))
+                for anchor in (n for n in nodes if n.attrs.get('href') == url):
+                    self.assertEqual(anchor.attrs['target'], '_blank')
+                    self.assertEqual(anchor.attrs['rel'], 'noopener noreferrer')
 
     def test_embodied_projects_and_experiment_assets(self):
         ids = {'ego2agent', 'so-arm101', 'supersensing', 'robot-typing'}
-        cards = list(elements(REFERENCE.pages['/projects']))
+        home = list(elements(REFERENCE.pages['/']))
         details = list(elements(REFERENCE.pages['/projects/embodied']))
         anchors = {node.attrs.get('id') for node in details if node.tag == 'section'}
         self.assertEqual(anchors, ids)
-        links = {node.attrs.get('href') for node in cards if node.tag == 'a'}
+        links = {node.attrs.get('href') for node in home if node.tag == 'a'}
         for name in ids:
             self.assertIn('/projects/embodied/#' + name, links)
-        card_ids = {node.attrs.get('id') for node in cards if node.tag == 'article'}
-        self.assertTrue(({'medworld-jepa', 'videoaudience', 'vertebrae-study', 'vidfm3d'} | ids) <= card_ids)
-        for route in ('/', '/about', '/projects'):
-            ego = next(n for n in elements(REFERENCE.pages[route]) if n.attrs.get('id') == 'ego2agent')
-            self.assertIn('Body Sense', next(n for n in elements(ego) if n.tag == 'h3').model_dump_json())
-            cover = next(n for n in elements(ego) if n.tag == 'img')
-            self.assertEqual(cover.attrs['src'], '/experiments/nave.webp')
+        card_ids = {node.attrs.get('id') for node in home if node.tag == 'article' and 'card' in node.attrs.get('class', '')}
+        self.assertEqual(card_ids, {'medworld-jepa', 'videoaudience', 'vertebrae-study', 'vidfm3d'} | ids)
+        ego = next(n for n in home if n.attrs.get('id') == 'ego2agent')
+        self.assertIn('Body Sense', next(n for n in elements(ego) if n.tag == 'h3').model_dump_json())
+        cover = next(n for n in elements(ego) if n.tag == 'img')
+        self.assertEqual(cover.attrs['src'], '/experiments/nave.webp')
         heading = next(n for n in details if n.attrs.get('id') == 'ego2agent-title')
         self.assertIn('Body Sense', heading.model_dump_json())
         self.assertEqual(sum(node.tag == 'video' for node in details), 7)
         self.assertTrue(any(n.attrs.get('id') == 'cathedral' for n in details))
         self.assertIn('/experiments/pickup.mp4', {n.attrs.get('src') for n in details})
         self.assertIn('/experiments/keyboard-hardware.mp4', {n.attrs.get('src') for n in details})
-        for route, prefix in [('/', 'selected-'), ('/publications', '')]:
-            for name in ('ismrm-2026', 'ijms-druggable-proteins'):
-                paper = next(n for n in elements(REFERENCE.pages[route]) if n.attrs.get('id') == prefix + name)
-                self.assertIn('Accepted', paper.model_dump_json())
-                self.assertNotIn('First author', paper.model_dump_json())
-                self.assertNotIn('Power Pitch Oral', paper.model_dump_json())
+        for name in ('ismrm-2026', 'ijms-druggable-proteins'):
+            paper = next(n for n in home if n.attrs.get('id') == name)
+            self.assertIn('Accepted', paper.model_dump_json())
+            self.assertNotIn('First author', paper.model_dump_json())
+            self.assertNotIn('Power Pitch Oral', paper.model_dump_json())
+            self.assertTrue(any(n.tag == 'details' for n in elements(paper)))
         replay = next(n for n in details if n.attrs.get('data-replay') == 'navigation')
         self.assertEqual(len(replay.children), 4)
         public = Path(__file__).resolve().parents[1] / 'frontend/public'
-        for node in cards + details:
+        for node in home + details:
             for attr in ('src', 'poster'):
                 url = node.attrs.get(attr, '')
                 if url.startswith('/experiments/'):
@@ -123,7 +127,6 @@ class PortfolioTests(unittest.TestCase):
         for path in ('CV.pdf', 'resume.pdf', 'previews/cv-1.png', 'previews/cv-2.png', 'previews/resume-1.png'):
             self.assertFalse((public / path).exists())
         self.assertNotIn('/cv', REFERENCE.pages)
-        self.assertFalse(any(item.path == '/cv' for item in REFERENCE.navigation))
         self.assertNotIn('/CV.pdf', REFERENCE.profile.model_dump_json())
         self.assertFalse((public / 'downloads/MDLE-V8.pptx').exists())
         self.assertFalse((public / 'img/simg-8f5a877c.webp').exists())
@@ -137,7 +140,7 @@ class PortfolioTests(unittest.TestCase):
             pdf = public / url.lstrip('/')
             self.assertTrue(pdf.is_file(), url)
             self.assertTrue(pdf.read_bytes().startswith(b'%PDF-'), url)
-        for scope in (REFERENCE.pages['/'], REFERENCE.pages['/about'], REFERENCE.profile):
+        for scope in (REFERENCE.pages['/'], REFERENCE.profile):
             anchors = {n.attrs.get('href'): n for n in elements(scope) if n.tag == 'a' and 'download' in n.attrs}
             for url, (filename, label) in resumes.items():
                 self.assertIn(url, anchors)
@@ -161,13 +164,19 @@ class PortfolioTests(unittest.TestCase):
                     self.assertEqual(response.status_code, 200, route)
                     self.assertEqual(response.text, index)
                 for route, target in ROUTE_REDIRECTS.items():
+                    base, sep, fragment = target.partition('#')
+                    expected_location = base + '?from=old-link' + (sep + fragment if sep else '')
                     for suffix in ('', '/'):
                         response = client.get(route + suffix + '?from=old-link', follow_redirects=False)
-                        self.assertEqual(response.status_code, 308)
-                        self.assertEqual(response.headers['location'], target + '?from=old-link')
+                        self.assertEqual(response.status_code, 308, route)
+                        self.assertEqual(response.headers['location'], expected_location)
                     redirect = (dist / route.strip('/') / 'index.html').read_text()
                     self.assertIn('location.replace(', redirect)
-                    self.assertIn('location.search+location.hash', redirect)
+                    self.assertIn('location.search+', redirect)
+                    if fragment:
+                        self.assertIn(f'(location.hash||"#{fragment}")', redirect)
+                    else:
+                        self.assertIn('location.search+location.hash', redirect)
                     self.assertIn(f'href="{target}"', redirect)
                 self.assertEqual(client.get("/api/missing").status_code, 404)
                 for path in ('/cv', '/CV.pdf', '/resume.pdf', '/previews/cv-1.png'):
